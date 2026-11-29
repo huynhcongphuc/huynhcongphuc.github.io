@@ -2,23 +2,12 @@
   "source": "Google Analytics 4",
   "property_id": "287327003",
   "measurement_id": "G-GT3E67GPJM",
-  "updated_at": "2026-11-29T16:13:36.392931+00:00",
+  "updated_at": "2026-11-29T22:43:43.271344+00:00",
   "realtime": {
-    "active_users": 1,
-    "views": 1,
-    "countries": [
-      {
-        "country": "United States",
-        "users": 1
-      }
-    ],
-    "pages": [
-      {
-        "page": "Huỳnh Công Phúc | Kỹ sư Hệ thống điện, SCADA & Tự động hóa",
-        "users": 1,
-        "views": 1
-      }
-    ],
+    "active_users": 0,
+    "views": 0,
+    "countries": [],
+    "pages": [],
     "downloads": 0,
     "research_downloads": 0,
     "software": [
@@ -88,14 +77,19 @@
   },
   "periods": {
     "today": {
-      "sessions": 0,
-      "users": 0,
-      "views": 0,
+      "sessions": 1,
+      "users": 1,
+      "views": 1,
       "downloads": 0,
       "research_downloads": 0,
       "vietnam": 0,
-      "abroad": 0,
-      "countries": [],
+      "abroad": 1,
+      "countries": [
+        {
+          "country": "United States",
+          "users": 1
+        }
+      ],
       "software": [
         {
           "event": "download_secureapp",
@@ -245,17 +239,17 @@
       ]
     },
     "30d": {
-      "sessions": 55,
-      "users": 55,
-      "views": 66,
+      "sessions": 57,
+      "users": 57,
+      "views": 68,
       "downloads": 0,
       "research_downloads": 0,
       "vietnam": 3,
-      "abroad": 52,
+      "abroad": 54,
       "countries": [
         {
           "country": "United States",
-          "users": 45
+          "users": 47
         },
         {
           "country": "Unknown",
@@ -344,17 +338,17 @@
       ]
     },
     "all": {
-      "sessions": 207,
-      "users": 159,
-      "views": 510,
+      "sessions": 209,
+      "users": 161,
+      "views": 512,
       "downloads": 13,
       "research_downloads": 18,
       "vietnam": 26,
-      "abroad": 133,
+      "abroad": 135,
       "countries": [
         {
           "country": "United States",
-          "users": 103
+          "users": 105
         },
         {
           "country": "Vietnam",
@@ -585,6 +579,22 @@
       "sessions": 2,
       "users": 2,
       "views": 2,
+      "software_downloads": 0,
+      "research_downloads": 0
+    },
+    {
+      "date": "20261129",
+      "sessions": 1,
+      "users": 1,
+      "views": 1,
+      "software_downloads": 0,
+      "research_downloads": 0
+    },
+    {
+      "date": "20261130",
+      "sessions": 1,
+      "users": 1,
+      "views": 1,
       "software_downloads": 0,
       "research_downloads": 0
     }

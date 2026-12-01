@@ -2,12 +2,18 @@
   "source": "Google Analytics 4",
   "property_id": "287327003",
   "measurement_id": "G-GT3E67GPJM",
-  "updated_at": "2026-11-30T14:37:23.215185+00:00",
+  "updated_at": "2026-12-01T05:07:49.312941+00:00",
   "realtime": {
     "active_users": 0,
-    "views": 0,
+    "views": 1,
     "countries": [],
-    "pages": [],
+    "pages": [
+      {
+        "page": "Huynh Cong Phuc | Power Systems, SCADA & Automation Engineer",
+        "users": 0,
+        "views": 1
+      }
+    ],
     "downloads": 0,
     "research_downloads": 0,
     "software": [
@@ -77,19 +83,14 @@
   },
   "periods": {
     "today": {
-      "sessions": 1,
-      "users": 1,
-      "views": 1,
+      "sessions": 0,
+      "users": 0,
+      "views": 0,
       "downloads": 0,
       "research_downloads": 0,
       "vietnam": 0,
-      "abroad": 1,
-      "countries": [
-        {
-          "country": "United States",
-          "users": 1
-        }
-      ],
+      "abroad": 0,
+      "countries": [],
       "software": [
         {
           "event": "download_secureapp",
@@ -156,17 +157,17 @@
       ]
     },
     "7d": {
-      "sessions": 7,
-      "users": 7,
-      "views": 7,
+      "sessions": 6,
+      "users": 6,
+      "views": 6,
       "downloads": 0,
       "research_downloads": 0,
       "vietnam": 0,
-      "abroad": 7,
+      "abroad": 6,
       "countries": [
         {
           "country": "United States",
-          "users": 6
+          "users": 5
         },
         {
           "country": "Brazil",

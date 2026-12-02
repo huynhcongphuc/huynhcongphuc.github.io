@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01T16:08:13.608740+00:00",
-  "mode": "2 international + 9 Vietnam | max age 12 months",
+  "updated_at": "2026-12-02T21:35:39.558475+00:00",
+  "mode": "2 international + 8 Vietnam | max age 12 months",
   "focus": [
     "Electrical Power System",
     "Electrical SCADA/EMS/DMS",
@@ -35,7 +35,7 @@
     },
     "Tạp chí Năng lượng Việt Nam": {
       "ok": true,
-      "available": 7,
+      "available": 6,
       "url": "https://nangluongvietnam.vn/"
     },
     "ICON": {
@@ -78,10 +78,26 @@
       "score": 7
     },
     {
+      "title": "Đóng điện Trạm biến áp 220kV Hải Hậu, tăng cường đảm bảo điện cho tỉnh Ninh Bình",
+      "summary": "Vào lúc 1h20 phút ngày 2/12/2026, Tổng công ty Truyền tải điện Quốc gia (EVNNPT), Ban Quản lý dự án các công trình điện miền Bắc (NPMB) phối hợp với T",
+      "url": "https://nangluongvietnam.vn/dong-dien-tram-bien-ap-220kv-hai-hau-tang-cuong-dam-bao-dien-cho-tinh-ninh-binh-36989.html",
+      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/122026/02/08/croped/anh2dongdien212202620261202083035.jpg?randTime=1796246981",
+      "source": "Tạp chí Năng lượng Việt Nam",
+      "source_url": "https://nangluongvietnam.vn/",
+      "published": "2026-12-02T08:33:58+07:00",
+      "published_label": "02/12/2026",
+      "tags": [
+        "power"
+      ],
+      "icon": "network",
+      "region": "vietnam",
+      "score": 8
+    },
+    {
       "title": "Đóng điện Trạm biến áp 220kV Yên Dũng (Bắc Ninh) và đường dây đấu nối",
       "summary": "Vào lúc 22h50 phút, ngày 30/11/2026, Tổng công ty Truyền tải điện Quốc gia (EVNNPT), Ban Quản lý dự án các công trình điện miền Bắc (NPMB) phối hợp vớ",
       "url": "https://nangluongvietnam.vn/dong-dien-tram-bien-ap-220kv-yen-dung-bac-ninh-va-duong-day-dau-noi-36978.html",
-      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/122026/01/08/croped/anh4dongdienyendung3011202620261201082751.jpg?randTime=1796141149",
+      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/122026/01/08/croped/anh4dongdienyendung3011202620261201082751.jpg?randTime=1796246981",
       "source": "Tạp chí Năng lượng Việt Nam",
       "source_url": "https://nangluongvietnam.vn/",
       "published": "2026-12-01T08:33:30+07:00",
@@ -97,7 +113,7 @@
       "title": "GG Power tiên phong công nghệ lưu trữ năng lượng (BESS) Made in Vietnam",
       "summary": "Ngày 28/11/2026, tại Hưng Yên, GG Power tổ chức tọa đàm báo chí về năng lượng tái tạo; đồng thời giới thiệu 3 dòng pin lưu trữ dành cho hộ gia đình: E",
       "url": "https://nangluongvietnam.vn/gg-power-tien-phong-cong-nghe-luu-tru-nang-luong-bess-made-in-vietnam-36976.html",
-      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/112026/30/08/935906916-122195915120640257-4381017624525936182-n20261130083352.jpg?rt=20261130083403?randTime=1796141125",
+      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/112026/30/08/935906916-122195915120640257-4381017624525936182-n20261130083352.jpg?rt=20261130083403?randTime=1796246982",
       "source": "Tạp chí Năng lượng Việt Nam",
       "source_url": "https://nangluongvietnam.vn/",
       "published": "2026-11-30T08:45:40+07:00",
@@ -110,26 +126,10 @@
       "score": 19
     },
     {
-      "title": "Triển khai thi công dự án Trạm biến áp 500kV Nam Định và đường dây đấu nối",
-      "summary": "Ngày 28/11/2026, Tổng công ty Truyền tải điện Quốc gia (EVNNPT), Ban Quản lý dự án các công trình điện miền Bắc (NPMB) phối hợp với chính quyền xã Hải",
-      "url": "https://nangluongvietnam.vn/trien-khai-thi-cong-du-an-tram-bien-ap-500kv-nam-dinh-va-duong-day-dau-noi-36972.html",
-      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/112026/28/16/in_social/anh1khoicongnamdinh2811202620261128160946.jpg?randTime=1796141124",
-      "source": "Tạp chí Năng lượng Việt Nam",
-      "source_url": "https://nangluongvietnam.vn/",
-      "published": "2026-11-28T16:13:10+07:00",
-      "published_label": "28/11/2026",
-      "tags": [
-        "power"
-      ],
-      "icon": "network",
-      "region": "vietnam",
-      "score": 8
-    },
-    {
       "title": "Một số điểm đáng chú ý của Luật Điện lực (2026) và các tác động đến người dân, doanh nghiệp, nhà đầu tư",
       "summary": "Quốc hội thông qua Luật sửa đổi, bổ sung một số điều của Luật Điện lực ngày 21/11/2026, trong bối cảnh nhiều vướng mắc về đầu tư nguồn điện, lưới điện",
       "url": "https://nangluongvietnam.vn/mot-so-diem-dang-chu-y-cua-luat-dien-luc-2026-va-cac-tac-dong-den-nguoi-dan-doanh-nghiep-nha-dau-tu-36957.html",
-      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/112026/25/08/in_social/1-220261125085953.jpg?randTime=1796141157",
+      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/112026/25/08/in_social/1-220261125085953.jpg?randTime=1796246980",
       "source": "Tạp chí Năng lượng Việt Nam",
       "source_url": "https://nangluongvietnam.vn/",
       "published": "2026-11-27T04:03:59+07:00",
@@ -145,7 +145,7 @@
       "title": "Sau dự án Điện mặt trời ROX Issyk-Kul, ROX Group mở rộng đầu tư năng lượng tái tạo tại Azerbaijan",
       "summary": "Trong khuôn khổ chuyến thăm chính thức Việt Nam của lãnh đạo cấp cao Cộng hòa Azerbaijan, ngày 21/11 tại Hà Nội, với sự chứng kiến của Tổng Bí thư, Ch",
       "url": "https://nangluongvietnam.vn/sau-du-an-dien-mat-troi-rox-issyk-kul-rox-group-mo-rong-dau-tu-nang-luong-tai-tao-tai-azerbaijan-36955.html",
-      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/112026/25/07/anh-2-179525908973295101019620261125073640.jpg?rt=20261125074432?randTime=1796141003",
+      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/112026/25/07/anh-2-179525908973295101019620261125073640.jpg?rt=20261125074432?randTime=1796246816",
       "source": "Tạp chí Năng lượng Việt Nam",
       "source_url": "https://nangluongvietnam.vn/",
       "published": "2026-11-25T07:45:25+07:00",
@@ -158,26 +158,10 @@
       "score": 8
     },
     {
-      "title": "Cung ứng điện giai đoạn 2027-2030: Vì sao quản lý nhu cầu phải trở thành một nguồn lực của hệ thống?",
-      "summary": "Nhu cầu điện tiếp tục tăng trong khi nhiều dự án nguồn và lưới điện còn đối mặt với khó khăn về tiến độ. Vì thế, bảo đảm điện giai đoạn 2027-2030 khôn",
-      "url": "https://nangluongvietnam.vn/cung-ung-dien-giai-doan-2027-2030-vi-sao-quan-ly-nhu-cau-phai-tro-thanh-mot-nguon-luc-cua-he-thong-36870.html",
-      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/112026/05/10/in_social/423120261105103839.jpg?randTime=1796140684",
-      "source": "Tạp chí Năng lượng Việt Nam",
-      "source_url": "https://nangluongvietnam.vn/",
-      "published": "2026-11-22T05:45:18+07:00",
-      "published_label": "22/11/2026",
-      "tags": [
-        "power"
-      ],
-      "icon": "network",
-      "region": "vietnam",
-      "score": 8
-    },
-    {
       "title": "Nhà máy điện hạt nhân đầu tiên của Bangladesh chính thức kết nối với lưới điện quốc gia",
       "summary": "Ngày 17/11/2026, Rooppur 1 - Nhà máy điện hạt nhân đầu tiên của Bangladesh, được kết nối với lưới điện quốc gia và cung cấp những kWh đầu tiên. Sự kiệ",
       "url": "https://nangluongvietnam.vn/nha-may-dien-hat-nhan-dau-tien-cua-bangladesh-chinh-thuc-ket-noi-voi-luoi-dien-quoc-gia-36941.html",
-      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/112026/19/07/in_social/1020261119073631.jpg?randTime=1796141128",
+      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/112026/19/07/in_social/1020261119073631.jpg?randTime=1796246982",
       "source": "Tạp chí Năng lượng Việt Nam",
       "source_url": "https://nangluongvietnam.vn/",
       "published": "2026-11-19T07:39:32+07:00",

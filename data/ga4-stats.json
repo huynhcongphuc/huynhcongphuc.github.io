@@ -2,7 +2,7 @@
   "source": "Google Analytics 4",
   "property_id": "287327003",
   "measurement_id": "G-GT3E67GPJM",
-  "updated_at": "2026-12-01T23:52:09.204786+00:00",
+  "updated_at": "2026-12-02T20:02:40.507355+00:00",
   "realtime": {
     "active_users": 0,
     "views": 0,
@@ -151,17 +151,17 @@
       ]
     },
     "7d": {
-      "sessions": 7,
-      "users": 6,
-      "views": 7,
+      "sessions": 9,
+      "users": 8,
+      "views": 9,
       "downloads": 0,
       "research_downloads": 0,
       "vietnam": 0,
-      "abroad": 6,
+      "abroad": 8,
       "countries": [
         {
           "country": "United States",
-          "users": 5
+          "users": 7
         },
         {
           "country": "Brazil",
@@ -234,17 +234,17 @@
       ]
     },
     "30d": {
-      "sessions": 58,
-      "users": 57,
-      "views": 69,
+      "sessions": 61,
+      "users": 60,
+      "views": 72,
       "downloads": 0,
       "research_downloads": 0,
-      "vietnam": 3,
-      "abroad": 54,
+      "vietnam": 2,
+      "abroad": 58,
       "countries": [
         {
           "country": "United States",
-          "users": 47
+          "users": 51
         },
         {
           "country": "Unknown",
@@ -252,7 +252,7 @@
         },
         {
           "country": "Vietnam",
-          "users": 3
+          "users": 2
         },
         {
           "country": "Australia",
@@ -333,17 +333,17 @@
       ]
     },
     "all": {
-      "sessions": 210,
-      "users": 161,
-      "views": 513,
+      "sessions": 214,
+      "users": 165,
+      "views": 517,
       "downloads": 13,
       "research_downloads": 18,
       "vietnam": 26,
-      "abroad": 135,
+      "abroad": 139,
       "countries": [
         {
           "country": "United States",
-          "users": 105
+          "users": 109
         },
         {
           "country": "Vietnam",
@@ -449,14 +449,6 @@
     }
   },
   "daily": [
-    {
-      "date": "20261103",
-      "sessions": 1,
-      "users": 1,
-      "views": 1,
-      "software_downloads": 0,
-      "research_downloads": 0
-    },
     {
       "date": "20261104",
       "sessions": 2,
@@ -598,6 +590,14 @@
       "sessions": 1,
       "users": 0,
       "views": 1,
+      "software_downloads": 0,
+      "research_downloads": 0
+    },
+    {
+      "date": "20261202",
+      "sessions": 4,
+      "users": 4,
+      "views": 4,
       "software_downloads": 0,
       "research_downloads": 0
     }

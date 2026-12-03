@@ -92,6 +92,11 @@ def merged_research_counts(start,end):
     fallback=research_link_fallback(start,end)
     return {ev:max(specific.get(ev,0),fallback.get(ev,0)) for ev in RESEARCH_EVENTS}
 
+def goldfish_views(start,end):
+    # Standard page views, not a second custom event; avoid double counting.
+    req=RunReportRequest(property=PROP,date_ranges=[DateRange(start_date=start,end_date=end)],metrics=[Metric(name='screenPageViews')],dimension_filter=FilterExpression(filter=Filter(field_name='pagePath',string_filter=Filter.StringFilter(match_type=Filter.StringFilter.MatchType.EXACT,value='/goldfish.html'))))
+    return metric_value(client.run_report(req))
+
 def period(start,end='today'):
     sessions=metric_value(report(start,end,[],['sessions']))
     users=metric_value(report(start,end,[],['activeUsers']))
@@ -109,7 +114,7 @@ def period(start,end='today'):
     research_downloads=sum(rs_counts.values())
     sw=[{'event':ev,'name':label,'downloads':sw_counts.get(ev,0)} for ev,label in SOFTWARE_EVENTS.items()]
     research=[{'event':ev,'name':label,'downloads':rs_counts.get(ev,0)} for ev,label in RESEARCH_EVENTS.items()]
-    return {'sessions':sessions,'users':users,'views':views,'downloads':downloads,'research_downloads':research_downloads,'vietnam':vn,'abroad':abroad,'countries':countries[:10],'software':sw,'research':research}
+    return {'sessions':sessions,'users':users,'views':views,'goldfish_views':goldfish_views(start,end),'downloads':downloads,'research_downloads':research_downloads,'vietnam':vn,'abroad':abroad,'countries':countries[:10],'software':sw,'research':research}
 
 def realtime():
     active=0; views=0; pages=[]

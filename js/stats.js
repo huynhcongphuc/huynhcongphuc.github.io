@@ -78,6 +78,9 @@ document.addEventListener('DOMContentLoaded',()=>{
     if(!stats)return;const l=lang(),fmt=nf(),rt=stats.realtime||{},d=stats.periods?.[range]||stats.periods?.['7d']||{};
     document.getElementById('realtime-users').textContent=fmt.format(rt.active_users||0);document.getElementById('realtime-views').textContent=fmt.format(rt.views||0);
     document.getElementById('sessions').textContent=fmt.format(d.sessions||0);document.getElementById('users').textContent=fmt.format(d.users||0);
+    const goldfish=document.getElementById('goldfish-views'),goldfishLabel=document.getElementById('goldfish-label');
+    if(goldfish)goldfish.textContent=Number.isFinite(d.goldfish_views)?fmt.format(d.goldfish_views):'—';
+    if(goldfishLabel)goldfishLabel.textContent=l==='en'?'Goldfish page views':'Lượt xem Đam mê cá vàng';
     const realtimeVietnam=(rt.countries||[]).find(x=>String(x.country).toLowerCase()==='vietnam')?.users||0;document.getElementById('vietnam').textContent=fmt.format((d.vietnam||0)>0?(d.vietnam||0):realtimeVietnam);document.getElementById('downloads').textContent=fmt.format((d.downloads||0)>0?(d.downloads||0):(rt.downloads||0));
     const researchData=mergeResearch(d.research||[],rt.research||[]),calculatedResearchTotal=researchData.reduce((sum,x)=>sum+(x.downloads||0),0),researchTotal=Math.max(d.research_downloads||0,rt.research_downloads||0,calculatedResearchTotal);document.getElementById('research-downloads').textContent=fmt.format(researchTotal);
     const countryData=(d.countries||[]).length?(d.countries||[]):(rt.countries||[]),max=Math.max(1,...countryData.map(x=>x.users));document.getElementById('country-rows').innerHTML=countryData.length?countryData.map(x=>`<tr><td>${esc(countryName(x.country))}<div class="geo-bar"><i style="width:${Math.round(x.users*100/max)}%"></i></div></td><td>${fmt.format(x.users)}</td></tr>`).join(''):`<tr><td>${TEXT[l].noData}</td><td>0</td></tr>`;

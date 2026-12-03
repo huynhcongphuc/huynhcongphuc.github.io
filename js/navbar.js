@@ -64,6 +64,19 @@ document.addEventListener('DOMContentLoaded',()=>{
     if(languageToggle) nav.insertBefore(statsLink,languageToggle); else nav.appendChild(statsLink);
     if('MutationObserver' in window)new MutationObserver(syncStatsLabel).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
   }
+  if(nav){
+    let goldfishLink=nav.querySelector('a[href="goldfish.html"]');
+    if(!goldfishLink){
+      goldfishLink=document.createElement('a');goldfishLink.href='goldfish.html';
+      const before=nav.querySelector('a[href="stats.html"]')||nav.querySelector('[data-language-toggle]')||nav.querySelector('.nav-cta');
+      if(before)nav.insertBefore(goldfishLink,before);else nav.appendChild(goldfishLink);
+    }
+    const syncGoldfishLabel=()=>{goldfishLink.textContent=(document.documentElement.lang||'vi').toLowerCase().startsWith('en')?'Goldfish':'Đam mê cá vàng';};
+    syncGoldfishLabel();
+    if(location.pathname.endsWith('/goldfish.html')){goldfishLink.classList.add('active');goldfishLink.setAttribute('aria-current','page');}
+    if('MutationObserver' in window)new MutationObserver(syncGoldfishLabel).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+  }
+
   if(nav && !nav.querySelector('[data-language-toggle]')){
     const langButton=document.createElement('button'); langButton.className='language-toggle'; langButton.type='button'; langButton.dataset.languageToggle='';
     langButton.innerHTML='<i data-lucide="languages"></i><span>English</span>';

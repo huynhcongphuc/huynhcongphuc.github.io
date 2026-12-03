@@ -2,12 +2,43 @@
   "source": "Google Analytics 4",
   "property_id": "287327003",
   "measurement_id": "G-GT3E67GPJM",
-  "updated_at": "2026-12-02T20:02:40.507355+00:00",
+  "updated_at": "2026-12-03T03:56:59.702912+00:00",
   "realtime": {
-    "active_users": 0,
-    "views": 0,
-    "countries": [],
-    "pages": [],
+    "active_users": 2,
+    "views": 6,
+    "countries": [
+      {
+        "country": "Vietnam",
+        "users": 2
+      }
+    ],
+    "pages": [
+      {
+        "page": "Huỳnh Công Phúc | Kỹ sư Hệ thống điện, SCADA & Tự động hóa",
+        "users": 2,
+        "views": 3
+      },
+      {
+        "page": "Huynh Cong Phuc | Power Systems, SCADA & Automation Engineer",
+        "users": 1,
+        "views": 1
+      },
+      {
+        "page": "Nghiên cứu hệ thống điện, DERMS & IEEE 2030.5 | Huỳnh Công Phúc",
+        "users": 1,
+        "views": 1
+      },
+      {
+        "page": "Phần mềm SCADA, DER, Microgrid & VPP | Huỳnh Công Phúc",
+        "users": 1,
+        "views": 1
+      },
+      {
+        "page": "Sản phẩm công nghệ | Huỳnh Công Phúc",
+        "users": 1,
+        "views": 0
+      }
+    ],
     "downloads": 0,
     "research_downloads": 0,
     "software": [
@@ -80,6 +111,7 @@
       "sessions": 0,
       "users": 0,
       "views": 0,
+      "goldfish_views": 0,
       "downloads": 0,
       "research_downloads": 0,
       "vietnam": 0,
@@ -154,6 +186,7 @@
       "sessions": 9,
       "users": 8,
       "views": 9,
+      "goldfish_views": 0,
       "downloads": 0,
       "research_downloads": 0,
       "vietnam": 0,
@@ -237,6 +270,7 @@
       "sessions": 61,
       "users": 60,
       "views": 72,
+      "goldfish_views": 0,
       "downloads": 0,
       "research_downloads": 0,
       "vietnam": 2,
@@ -336,6 +370,7 @@
       "sessions": 214,
       "users": 165,
       "views": 517,
+      "goldfish_views": 0,
       "downloads": 13,
       "research_downloads": 18,
       "vietnam": 26,

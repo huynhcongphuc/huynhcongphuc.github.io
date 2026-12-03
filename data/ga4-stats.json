@@ -2,43 +2,12 @@
   "source": "Google Analytics 4",
   "property_id": "287327003",
   "measurement_id": "G-GT3E67GPJM",
-  "updated_at": "2026-12-03T03:56:59.702912+00:00",
+  "updated_at": "2026-12-03T20:30:57.601259+00:00",
   "realtime": {
-    "active_users": 2,
-    "views": 6,
-    "countries": [
-      {
-        "country": "Vietnam",
-        "users": 2
-      }
-    ],
-    "pages": [
-      {
-        "page": "Huỳnh Công Phúc | Kỹ sư Hệ thống điện, SCADA & Tự động hóa",
-        "users": 2,
-        "views": 3
-      },
-      {
-        "page": "Huynh Cong Phuc | Power Systems, SCADA & Automation Engineer",
-        "users": 1,
-        "views": 1
-      },
-      {
-        "page": "Nghiên cứu hệ thống điện, DERMS & IEEE 2030.5 | Huỳnh Công Phúc",
-        "users": 1,
-        "views": 1
-      },
-      {
-        "page": "Phần mềm SCADA, DER, Microgrid & VPP | Huỳnh Công Phúc",
-        "users": 1,
-        "views": 1
-      },
-      {
-        "page": "Sản phẩm công nghệ | Huỳnh Công Phúc",
-        "users": 1,
-        "views": 0
-      }
-    ],
+    "active_users": 0,
+    "views": 0,
+    "countries": [],
+    "pages": [],
     "downloads": 0,
     "research_downloads": 0,
     "software": [
@@ -183,18 +152,22 @@
       ]
     },
     "7d": {
-      "sessions": 9,
-      "users": 8,
-      "views": 9,
-      "goldfish_views": 0,
+      "sessions": 13,
+      "users": 10,
+      "views": 31,
+      "goldfish_views": 9,
       "downloads": 0,
       "research_downloads": 0,
-      "vietnam": 0,
+      "vietnam": 2,
       "abroad": 8,
       "countries": [
         {
           "country": "United States",
           "users": 7
+        },
+        {
+          "country": "Vietnam",
+          "users": 2
         },
         {
           "country": "Brazil",
@@ -267,18 +240,18 @@
       ]
     },
     "30d": {
-      "sessions": 61,
+      "sessions": 63,
       "users": 60,
-      "views": 72,
-      "goldfish_views": 0,
+      "views": 92,
+      "goldfish_views": 9,
       "downloads": 0,
       "research_downloads": 0,
-      "vietnam": 2,
-      "abroad": 58,
+      "vietnam": 3,
+      "abroad": 57,
       "countries": [
         {
           "country": "United States",
-          "users": 51
+          "users": 50
         },
         {
           "country": "Unknown",
@@ -286,7 +259,7 @@
         },
         {
           "country": "Vietnam",
-          "users": 2
+          "users": 3
         },
         {
           "country": "Australia",
@@ -367,13 +340,13 @@
       ]
     },
     "all": {
-      "sessions": 214,
-      "users": 165,
-      "views": 517,
-      "goldfish_views": 0,
+      "sessions": 218,
+      "users": 166,
+      "views": 539,
+      "goldfish_views": 9,
       "downloads": 13,
       "research_downloads": 18,
-      "vietnam": 26,
+      "vietnam": 27,
       "abroad": 139,
       "countries": [
         {
@@ -382,7 +355,7 @@
         },
         {
           "country": "Vietnam",
-          "users": 26
+          "users": 27
         },
         {
           "country": "Unknown",
@@ -484,14 +457,6 @@
     }
   },
   "daily": [
-    {
-      "date": "20261104",
-      "sessions": 2,
-      "users": 2,
-      "views": 2,
-      "software_downloads": 0,
-      "research_downloads": 0
-    },
     {
       "date": "20261105",
       "sessions": 1,
@@ -633,6 +598,14 @@
       "sessions": 4,
       "users": 4,
       "views": 4,
+      "software_downloads": 0,
+      "research_downloads": 0
+    },
+    {
+      "date": "20261203",
+      "sessions": 4,
+      "users": 2,
+      "views": 22,
       "software_downloads": 0,
       "research_downloads": 0
     }

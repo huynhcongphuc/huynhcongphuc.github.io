@@ -2,7 +2,7 @@
   "source": "Google Analytics 4",
   "property_id": "287327003",
   "measurement_id": "G-GT3E67GPJM",
-  "updated_at": "2026-12-04T10:24:41.467256+00:00",
+  "updated_at": "2026-12-04T19:22:17.364900+00:00",
   "realtime": {
     "active_users": 0,
     "views": 0,
@@ -77,24 +77,15 @@
   },
   "periods": {
     "today": {
-      "sessions": 9,
-      "users": 5,
-      "views": 62,
-      "goldfish_views": 56,
+      "sessions": 0,
+      "users": 0,
+      "views": 0,
+      "goldfish_views": 0,
       "downloads": 0,
       "research_downloads": 0,
-      "vietnam": 4,
-      "abroad": 1,
-      "countries": [
-        {
-          "country": "Vietnam",
-          "users": 4
-        },
-        {
-          "country": "United States",
-          "users": 1
-        }
-      ],
+      "vietnam": 0,
+      "abroad": 0,
+      "countries": [],
       "software": [
         {
           "event": "download_secureapp",
@@ -161,26 +152,22 @@
       ]
     },
     "7d": {
-      "sessions": 22,
-      "users": 14,
-      "views": 93,
+      "sessions": 20,
+      "users": 12,
+      "views": 91,
       "goldfish_views": 65,
       "downloads": 0,
       "research_downloads": 0,
       "vietnam": 5,
-      "abroad": 9,
+      "abroad": 7,
       "countries": [
         {
           "country": "United States",
-          "users": 8
+          "users": 7
         },
         {
           "country": "Vietnam",
           "users": 5
-        },
-        {
-          "country": "Brazil",
-          "users": 1
         }
       ],
       "software": [
@@ -249,18 +236,18 @@
       ]
     },
     "30d": {
-      "sessions": 72,
-      "users": 64,
-      "views": 154,
+      "sessions": 71,
+      "users": 63,
+      "views": 153,
       "goldfish_views": 65,
       "downloads": 0,
       "research_downloads": 0,
       "vietnam": 6,
-      "abroad": 58,
+      "abroad": 57,
       "countries": [
         {
           "country": "United States",
-          "users": 51
+          "users": 50
         },
         {
           "country": "Vietnam",
@@ -466,14 +453,6 @@
     }
   },
   "daily": [
-    {
-      "date": "20261105",
-      "sessions": 1,
-      "users": 1,
-      "views": 1,
-      "software_downloads": 0,
-      "research_downloads": 0
-    },
     {
       "date": "20261106",
       "sessions": 1,

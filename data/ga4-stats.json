@@ -2,7 +2,7 @@
   "source": "Google Analytics 4",
   "property_id": "287327003",
   "measurement_id": "G-GT3E67GPJM",
-  "updated_at": "2026-12-04T19:22:17.364900+00:00",
+  "updated_at": "2026-12-05T01:58:18.262228+00:00",
   "realtime": {
     "active_users": 0,
     "views": 0,
@@ -77,10 +77,10 @@
   },
   "periods": {
     "today": {
-      "sessions": 0,
+      "sessions": 1,
       "users": 0,
-      "views": 0,
-      "goldfish_views": 0,
+      "views": 1,
+      "goldfish_views": 1,
       "downloads": 0,
       "research_downloads": 0,
       "vietnam": 0,
@@ -152,10 +152,10 @@
       ]
     },
     "7d": {
-      "sessions": 20,
+      "sessions": 21,
       "users": 12,
-      "views": 91,
-      "goldfish_views": 65,
+      "views": 92,
+      "goldfish_views": 66,
       "downloads": 0,
       "research_downloads": 0,
       "vietnam": 5,
@@ -236,10 +236,10 @@
       ]
     },
     "30d": {
-      "sessions": 71,
+      "sessions": 72,
       "users": 63,
-      "views": 153,
-      "goldfish_views": 65,
+      "views": 154,
+      "goldfish_views": 66,
       "downloads": 0,
       "research_downloads": 0,
       "vietnam": 6,
@@ -336,10 +336,10 @@
       ]
     },
     "all": {
-      "sessions": 227,
+      "sessions": 228,
       "users": 169,
-      "views": 601,
-      "goldfish_views": 65,
+      "views": 602,
+      "goldfish_views": 66,
       "downloads": 13,
       "research_downloads": 18,
       "vietnam": 29,
@@ -602,6 +602,14 @@
       "sessions": 9,
       "users": 5,
       "views": 62,
+      "software_downloads": 0,
+      "research_downloads": 0
+    },
+    {
+      "date": "20261205",
+      "sessions": 1,
+      "users": 0,
+      "views": 1,
       "software_downloads": 0,
       "research_downloads": 0
     }

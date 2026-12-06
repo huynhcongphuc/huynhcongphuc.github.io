@@ -2,12 +2,23 @@
   "source": "Google Analytics 4",
   "property_id": "287327003",
   "measurement_id": "G-GT3E67GPJM",
-  "updated_at": "2026-12-06T08:29:33.146044+00:00",
+  "updated_at": "2026-12-06T17:25:57.166277+00:00",
   "realtime": {
-    "active_users": 0,
-    "views": 0,
-    "countries": [],
-    "pages": [],
+    "active_users": 1,
+    "views": 1,
+    "countries": [
+      {
+        "country": "Hong Kong",
+        "users": 1
+      }
+    ],
+    "pages": [
+      {
+        "page": "Nghiên cứu hệ thống điện, DERMS & IEEE 2030.5 | Huỳnh Công Phúc",
+        "users": 1,
+        "views": 1
+      }
+    ],
     "downloads": 0,
     "research_downloads": 0,
     "software": [
@@ -236,18 +247,18 @@
       ]
     },
     "30d": {
-      "sessions": 74,
-      "users": 62,
-      "views": 164,
+      "sessions": 75,
+      "users": 63,
+      "views": 165,
       "goldfish_views": 70,
       "downloads": 0,
       "research_downloads": 0,
       "vietnam": 7,
-      "abroad": 56,
+      "abroad": 57,
       "countries": [
         {
           "country": "United States",
-          "users": 49
+          "users": 50
         },
         {
           "country": "Vietnam",
@@ -336,18 +347,18 @@
       ]
     },
     "all": {
-      "sessions": 231,
-      "users": 169,
-      "views": 614,
+      "sessions": 232,
+      "users": 170,
+      "views": 615,
       "goldfish_views": 70,
       "downloads": 13,
       "research_downloads": 18,
       "vietnam": 30,
-      "abroad": 140,
+      "abroad": 141,
       "countries": [
         {
           "country": "United States",
-          "users": 110
+          "users": 111
         },
         {
           "country": "Vietnam",
@@ -602,6 +613,14 @@
       "sessions": 4,
       "users": 2,
       "views": 13,
+      "software_downloads": 0,
+      "research_downloads": 0
+    },
+    {
+      "date": "20261206",
+      "sessions": 1,
+      "users": 1,
+      "views": 1,
       "software_downloads": 0,
       "research_downloads": 0
     }

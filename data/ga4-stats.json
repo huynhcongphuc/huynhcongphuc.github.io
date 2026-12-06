@@ -2,23 +2,12 @@
   "source": "Google Analytics 4",
   "property_id": "287327003",
   "measurement_id": "G-GT3E67GPJM",
-  "updated_at": "2026-12-06T17:25:57.166277+00:00",
+  "updated_at": "2026-12-06T23:35:34.417273+00:00",
   "realtime": {
-    "active_users": 1,
-    "views": 1,
-    "countries": [
-      {
-        "country": "Hong Kong",
-        "users": 1
-      }
-    ],
-    "pages": [
-      {
-        "page": "Nghiên cứu hệ thống điện, DERMS & IEEE 2030.5 | Huỳnh Công Phúc",
-        "users": 1,
-        "views": 1
-      }
-    ],
+    "active_users": 0,
+    "views": 0,
+    "countries": [],
+    "pages": [],
     "downloads": 0,
     "research_downloads": 0,
     "software": [
@@ -88,15 +77,24 @@
   },
   "periods": {
     "today": {
-      "sessions": 0,
-      "users": 0,
-      "views": 0,
+      "sessions": 2,
+      "users": 2,
+      "views": 2,
       "goldfish_views": 0,
       "downloads": 0,
       "research_downloads": 0,
       "vietnam": 0,
-      "abroad": 0,
-      "countries": [],
+      "abroad": 2,
+      "countries": [
+        {
+          "country": "Hong Kong",
+          "users": 1
+        },
+        {
+          "country": "Singapore",
+          "users": 1
+        }
+      ],
       "software": [
         {
           "event": "download_secureapp",
@@ -163,14 +161,14 @@
       ]
     },
     "7d": {
-      "sessions": 23,
-      "users": 12,
-      "views": 103,
+      "sessions": 25,
+      "users": 14,
+      "views": 105,
       "goldfish_views": 70,
       "downloads": 0,
       "research_downloads": 0,
       "vietnam": 6,
-      "abroad": 6,
+      "abroad": 8,
       "countries": [
         {
           "country": "United States",
@@ -179,6 +177,14 @@
         {
           "country": "Vietnam",
           "users": 6
+        },
+        {
+          "country": "Hong Kong",
+          "users": 1
+        },
+        {
+          "country": "Singapore",
+          "users": 1
         }
       ],
       "software": [
@@ -247,14 +253,14 @@
       ]
     },
     "30d": {
-      "sessions": 75,
-      "users": 63,
-      "views": 165,
+      "sessions": 77,
+      "users": 65,
+      "views": 167,
       "goldfish_views": 70,
       "downloads": 0,
       "research_downloads": 0,
       "vietnam": 7,
-      "abroad": 57,
+      "abroad": 59,
       "countries": [
         {
           "country": "United States",
@@ -274,6 +280,14 @@
         },
         {
           "country": "Brazil",
+          "users": 1
+        },
+        {
+          "country": "Hong Kong",
+          "users": 1
+        },
+        {
+          "country": "Singapore",
           "users": 1
         },
         {
@@ -347,14 +361,14 @@
       ]
     },
     "all": {
-      "sessions": 232,
-      "users": 170,
-      "views": 615,
+      "sessions": 234,
+      "users": 172,
+      "views": 617,
       "goldfish_views": 70,
       "downloads": 13,
       "research_downloads": 18,
       "vietnam": 30,
-      "abroad": 141,
+      "abroad": 143,
       "countries": [
         {
           "country": "United States",
@@ -621,6 +635,14 @@
       "sessions": 1,
       "users": 1,
       "views": 1,
+      "software_downloads": 0,
+      "research_downloads": 0
+    },
+    {
+      "date": "20261207",
+      "sessions": 2,
+      "users": 2,
+      "views": 2,
       "software_downloads": 0,
       "research_downloads": 0
     }

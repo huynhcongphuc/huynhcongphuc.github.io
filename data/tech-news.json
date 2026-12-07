@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06T07:36:57.027286+00:00",
-  "mode": "0 international + 6 Vietnam | max age 12 months",
+  "updated_at": "2026-12-07T08:15:48.460204+00:00",
+  "mode": "0 international + 5 Vietnam | max age 12 months",
   "focus": [
     "Electrical Power System",
     "Electrical SCADA/EMS/DMS",
@@ -35,7 +35,7 @@
     },
     "Tạp chí Năng lượng Việt Nam": {
       "ok": true,
-      "available": 3,
+      "available": 2,
       "url": "https://nangluongvietnam.vn/"
     },
     "ICON": {
@@ -62,26 +62,10 @@
       "score": 6
     },
     {
-      "title": "Khởi công 3 công trình lưới điện trung hạ thế phục vụ tổ chức Hội nghị APEC 2027",
-      "summary": "Ngày 3/12/2026, tại Đặc khu Phú Quốc, tỉnh An Giang, Tổng công ty Điện lực miền Nam (EVNSPC) tổ chức khởi công 3 công trình lưới điện trung hạ thế, nh",
-      "url": "https://nangluongvietnam.vn/khoi-cong-3-cong-trinh-luoi-dien-trung-ha-the-phuc-vu-to-chuc-hoi-nghi-apec-2027-36994.html",
-      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/122026/04/06/in_social/1120261204064051.jpg?randTime=1796542592",
-      "source": "Tạp chí Năng lượng Việt Nam",
-      "source_url": "https://nangluongvietnam.vn/",
-      "published": "2026-12-04T06:44:33+07:00",
-      "published_label": "04/12/2026",
-      "tags": [
-        "power"
-      ],
-      "icon": "network",
-      "region": "vietnam",
-      "score": 14
-    },
-    {
       "title": "GG Power tiên phong công nghệ lưu trữ năng lượng (BESS) Made in Vietnam",
       "summary": "Ngày 28/11/2026, tại Hưng Yên, GG Power tổ chức tọa đàm báo chí về năng lượng tái tạo; đồng thời giới thiệu 3 dòng pin lưu trữ dành cho hộ gia đình: E",
       "url": "https://nangluongvietnam.vn/gg-power-tien-phong-cong-nghe-luu-tru-nang-luong-bess-made-in-vietnam-36976.html",
-      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/112026/30/08/935906916-122195915120640257-4381017624525936182-n20261130083352.jpg?rt=20261130083403?randTime=1796542591",
+      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/112026/30/08/935906916-122195915120640257-4381017624525936182-n20261130083352.jpg?rt=20261130083403?randTime=1796631019",
       "source": "Tạp chí Năng lượng Việt Nam",
       "source_url": "https://nangluongvietnam.vn/",
       "published": "2026-11-30T08:45:40+07:00",
@@ -97,7 +81,7 @@
       "title": "Một số điểm đáng chú ý của Luật Điện lực (2026) và các tác động đến người dân, doanh nghiệp, nhà đầu tư",
       "summary": "Quốc hội thông qua Luật sửa đổi, bổ sung một số điều của Luật Điện lực ngày 21/11/2026, trong bối cảnh nhiều vướng mắc về đầu tư nguồn điện, lưới điện",
       "url": "https://nangluongvietnam.vn/mot-so-diem-dang-chu-y-cua-luat-dien-luc-2026-va-cac-tac-dong-den-nguoi-dan-doanh-nghiep-nha-dau-tu-36957.html",
-      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/112026/25/08/in_social/1-220261125085953.jpg?randTime=1796542598",
+      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/112026/25/08/in_social/1-220261125085953.jpg?randTime=1796630753",
       "source": "Tạp chí Năng lượng Việt Nam",
       "source_url": "https://nangluongvietnam.vn/",
       "published": "2026-11-27T04:03:59+07:00",

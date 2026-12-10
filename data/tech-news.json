@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-09T11:25:45.287478+00:00",
-  "mode": "0 international + 4 Vietnam | max age 12 months",
+  "updated_at": "2026-12-10T14:30:32.825119+00:00",
+  "mode": "0 international + 3 Vietnam | max age 12 months",
   "focus": [
     "Electrical Power System",
     "Electrical SCADA/EMS/DMS",
@@ -30,7 +30,7 @@
     },
     "Bộ Công Thương": {
       "ok": true,
-      "available": 1,
+      "available": 0,
       "url": "https://moit.gov.vn/"
     },
     "Tạp chí Năng lượng Việt Nam": {
@@ -46,26 +46,10 @@
   },
   "items": [
     {
-      "title": "Quyết định phê duyệt điều chỉnh cập nhật phương án đấu nối Dự án Nhà máy điện gió Tân Thành trong Quy hoạch phát triển điện lực quốc gia thời kỳ 2021-2030, tầm nhìn đến năm 2050 trên địa bàn tỉnh Đồng Tháp",
-      "summary": "Quyết định phê duyệt điều chỉnh cập nhật phương án đấu nối Dự án Nhà máy điện gió Tân Thành trong ...",
-      "url": "https://moit.gov.vn/van-ban-phap-luat/van-ban-phap-quy/quyet-dinh-phe-duyet-dieu-chinh-cap-nhat-phuong-an-dau-noi-du-an-nha-may-dien-gio-tan-thanh-trong-quy-hoach-phat-trien-d.html",
-      "image": "http://moit.gov.vn/upload/2005517/20261204/914836b12c23b4c53674c933b40e4105.jpg",
-      "source": "Bộ Công Thương",
-      "source_url": "https://moit.gov.vn/",
-      "published": "2026-12-04T20:38:03+07:00",
-      "published_label": "04/12/2026",
-      "tags": [
-        "power"
-      ],
-      "icon": "landmark",
-      "region": "vietnam",
-      "score": 6
-    },
-    {
       "title": "GG Power tiên phong công nghệ lưu trữ năng lượng (BESS) Made in Vietnam",
       "summary": "Ngày 28/11/2026, tại Hưng Yên, GG Power tổ chức tọa đàm báo chí về năng lượng tái tạo; đồng thời giới thiệu 3 dòng pin lưu trữ dành cho hộ gia đình: E",
       "url": "https://nangluongvietnam.vn/gg-power-tien-phong-cong-nghe-luu-tru-nang-luong-bess-made-in-vietnam-36976.html",
-      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/112026/30/08/935906916-122195915120640257-4381017624525936182-n20261130083352.jpg?rt=20261130083403?randTime=1796815060",
+      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/112026/30/08/935906916-122195915120640257-4381017624525936182-n20261130083352.jpg?rt=20261130083403?randTime=1796913005",
       "source": "Tạp chí Năng lượng Việt Nam",
       "source_url": "https://nangluongvietnam.vn/",
       "published": "2026-11-30T08:45:40+07:00",

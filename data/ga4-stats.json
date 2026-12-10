@@ -2,7 +2,7 @@
   "source": "Google Analytics 4",
   "property_id": "287327003",
   "measurement_id": "G-GT3E67GPJM",
-  "updated_at": "2026-12-10T05:42:17.796591+00:00",
+  "updated_at": "2026-12-10T21:25:42.833200+00:00",
   "realtime": {
     "active_users": 0,
     "views": 0,
@@ -77,24 +77,15 @@
   },
   "periods": {
     "today": {
-      "sessions": 3,
-      "users": 3,
-      "views": 6,
+      "sessions": 0,
+      "users": 0,
+      "views": 0,
       "goldfish_views": 0,
       "downloads": 0,
       "research_downloads": 0,
       "vietnam": 0,
-      "abroad": 4,
-      "countries": [
-        {
-          "country": "France",
-          "users": 3
-        },
-        {
-          "country": "Poland",
-          "users": 1
-        }
-      ],
+      "abroad": 0,
+      "countries": [],
       "software": [
         {
           "event": "download_secureapp",
@@ -161,25 +152,21 @@
       ]
     },
     "7d": {
-      "sessions": 20,
-      "users": 13,
-      "views": 86,
-      "goldfish_views": 61,
+      "sessions": 11,
+      "users": 9,
+      "views": 24,
+      "goldfish_views": 5,
       "downloads": 0,
       "research_downloads": 0,
-      "vietnam": 5,
-      "abroad": 9,
+      "vietnam": 2,
+      "abroad": 8,
       "countries": [
-        {
-          "country": "Vietnam",
-          "users": 5
-        },
         {
           "country": "France",
           "users": 4
         },
         {
-          "country": "United States",
+          "country": "Vietnam",
           "users": 2
         },
         {
@@ -192,6 +179,10 @@
         },
         {
           "country": "Singapore",
+          "users": 1
+        },
+        {
+          "country": "United States",
           "users": 1
         }
       ],

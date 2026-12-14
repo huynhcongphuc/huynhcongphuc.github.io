@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-13T13:30:14.699232+00:00",
-  "mode": "1 international + 6 Vietnam | max age 12 months",
+  "updated_at": "2026-12-14T14:09:33.889554+00:00",
+  "mode": "1 international + 7 Vietnam | max age 12 months",
   "focus": [
     "Electrical Power System",
     "Electrical SCADA/EMS/DMS",
@@ -35,7 +35,7 @@
     },
     "Tạp chí Năng lượng Việt Nam": {
       "ok": true,
-      "available": 4,
+      "available": 5,
       "url": "https://nangluongvietnam.vn/"
     },
     "ICON": {
@@ -62,10 +62,26 @@
       "score": 5
     },
     {
+      "title": "Tình hình thực hiện 3 dự án lưới điện trọng điểm của EVNNPT cấp điện cho sân bay Long Thành",
+      "summary": "Trước yêu cầu đảm bảo cung cấp điện phục vụ phát triển kinh tế - xã hội của thành phố Đồng Nai, đặc biệt là cho khu vực đô thị sân bay Long Thành và g",
+      "url": "https://nangluongvietnam.vn/tinh-hinh-thuc-hien-3-du-an-luoi-dien-trong-diem-cua-evnnpt-cap-dien-cho-san-bay-long-thanh-37044.html",
+      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/122026/14/14/in_social/anh1dongnai1412202620261214141857.jpg?randTime=1797257179",
+      "source": "Tạp chí Năng lượng Việt Nam",
+      "source_url": "https://nangluongvietnam.vn/",
+      "published": "2026-12-14T14:23:29+07:00",
+      "published_label": "14/12/2026",
+      "tags": [
+        "power"
+      ],
+      "icon": "network",
+      "region": "vietnam",
+      "score": 8
+    },
+    {
       "title": "Diễn đàn “Các dự án điện và công nghệ năng lượng ưu tiên đầu tư thay thế, bổ sung giai đoạn 2026-2035”",
       "summary": "Ngày 10/12/2026 tại Hà Nội, Hiệp hội Năng lượng Việt Nam (VEA) phối hợp với Cục Điện lực - Bộ Công Thương, Liên minh Lưu trữ Năng lượng và Tích hợp Hệ",
       "url": "https://nangluongvietnam.vn/dien-dan-cac-du-an-dien-va-cong-nghe-nang-luong-uu-tien-dau-tu-thay-the-bo-sung-giai-doan-2026-2035-37031.html",
-      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/122026/12/08/in_social/1797039252507-8576570955328032976-8576570955328032976-eca1ffb5644e51350811f1eafd428ba520261212083448.jpg?randTime=1797168342",
+      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/122026/12/08/in_social/1797039252507-8576570955328032976-8576570955328032976-eca1ffb5644e51350811f1eafd428ba520261212083448.jpg?randTime=1797257348",
       "source": "Tạp chí Năng lượng Việt Nam",
       "source_url": "https://nangluongvietnam.vn/",
       "published": "2026-12-12T09:48:14+07:00",
@@ -81,7 +97,7 @@
       "title": "Gắn biển công trình Trạm biến áp 220kV Hải Hậu (Ninh Bình) và đường dây đấu nối",
       "summary": "Ngày 11/12/2026, tại Ninh Bình, Tổng công ty Truyền tải điện Quốc gia (EVNNPT) tổ chức Lễ gắn biển công trình Trạm biến áp 220 kV Hải Hậu và đường dây",
       "url": "https://nangluongvietnam.vn/gan-bien-cong-trinh-tram-bien-ap-220kv-hai-hau-ninh-binh-va-duong-day-dau-noi-37035.html",
-      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/122026/12/11/in_social/anh11haihai111202620261212112339.jpg?randTime=1797168299",
+      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/122026/12/11/in_social/anh11haihai111202620261212112339.jpg?randTime=1797257344",
       "source": "Tạp chí Năng lượng Việt Nam",
       "source_url": "https://nangluongvietnam.vn/",
       "published": "2026-12-12T09:00:18+07:00",
@@ -97,7 +113,7 @@
       "title": "PV GAS, NSMO và các hộ tiêu thụ khí bàn giải pháp nguồn cung nhiên liệu cho sản xuất trong năm 2027",
       "summary": "Tại tỉnh Lâm Đồng, Tổng công ty Khí Việt Nam (PV GAS), Công ty Vận hành Hệ thống điện và Thị trường điện Quốc gia (NSMO) cùng các hộ tiêu thụ khí vừa",
       "url": "https://nangluongvietnam.vn/pv-gas-nsmo-va-cac-ho-tieu-thu-khi-ban-giai-phap-nguon-cung-nhien-lieu-cho-san-xuat-trong-nam-2027-37027.html",
-      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/122026/11/06/h1-8220261211062052.jpg?rt=20261211062216?randTime=1797168441",
+      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/122026/11/06/h1-8220261211062052.jpg?rt=20261211062216?randTime=1797257207",
       "source": "Tạp chí Năng lượng Việt Nam",
       "source_url": "https://nangluongvietnam.vn/",
       "published": "2026-12-11T06:34:07+07:00",
@@ -113,7 +129,7 @@
       "title": "GG Power tiên phong công nghệ lưu trữ năng lượng (BESS) Made in Vietnam",
       "summary": "Ngày 28/11/2026, tại Hưng Yên, GG Power tổ chức tọa đàm báo chí về năng lượng tái tạo; đồng thời giới thiệu 3 dòng pin lưu trữ dành cho hộ gia đình: E",
       "url": "https://nangluongvietnam.vn/gg-power-tien-phong-cong-nghe-luu-tru-nang-luong-bess-made-in-vietnam-36976.html",
-      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/112026/30/08/935906916-122195915120640257-4381017624525936182-n20261130083352.jpg?rt=20261130083403?randTime=1797168419",
+      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/112026/30/08/935906916-122195915120640257-4381017624525936182-n20261130083352.jpg?rt=20261130083403?randTime=1797257342",
       "source": "Tạp chí Năng lượng Việt Nam",
       "source_url": "https://nangluongvietnam.vn/",
       "published": "2026-11-30T08:45:40+07:00",

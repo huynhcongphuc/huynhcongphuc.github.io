@@ -2,7 +2,7 @@
   "source": "Google Analytics 4",
   "property_id": "287327003",
   "measurement_id": "G-GT3E67GPJM",
-  "updated_at": "2026-12-21T03:21:35.565689+00:00",
+  "updated_at": "2026-12-21T10:59:40.199665+00:00",
   "realtime": {
     "active_users": 0,
     "views": 0,
@@ -77,98 +77,15 @@
   },
   "periods": {
     "today": {
-      "sessions": 0,
-      "users": 0,
-      "views": 0,
-      "goldfish_views": 0,
-      "downloads": 0,
-      "research_downloads": 0,
-      "vietnam": 0,
-      "abroad": 0,
-      "countries": [],
-      "software": [
-        {
-          "event": "download_secureapp",
-          "name": "SecureApp",
-          "downloads": 0
-        },
-        {
-          "event": "download_master_server",
-          "name": "Master Server Protocol",
-          "downloads": 0
-        },
-        {
-          "event": "download_der_simulator",
-          "name": "DER Simulator",
-          "downloads": 0
-        },
-        {
-          "event": "download_microgrid_simulator",
-          "name": "Microgrid Simulator",
-          "downloads": 0
-        },
-        {
-          "event": "download_vpp_platform",
-          "name": "VPP Platform",
-          "downloads": 0
-        },
-        {
-          "event": "download_task_assignment_app",
-          "name": "App Giao Việc",
-          "downloads": 0
-        },
-        {
-          "event": "download_scan_network",
-          "name": "Scan Network",
-          "downloads": 0
-        },
-        {
-          "event": "download_flisr_log_analyzer",
-          "name": "FLISR Log Analyzer",
-          "downloads": 0
-        }
-      ],
-      "research": [
-        {
-          "event": "download_research_ieee2030_5",
-          "name": "IEEE 2030.11 & IEEE 2030.5 DERMS Research",
-          "downloads": 0
-        },
-        {
-          "event": "download_research_abess",
-          "name": "ABESS Reliability Paper",
-          "downloads": 0
-        },
-        {
-          "event": "download_research_flisr_ieee",
-          "name": "IEEE FLISR with DG Paper",
-          "downloads": 0
-        },
-        {
-          "event": "download_research_flisr_vn",
-          "name": "FLISR with Distributed Generation Paper",
-          "downloads": 0
-        }
-      ]
-    },
-    "7d": {
-      "sessions": 4,
-      "users": 4,
-      "views": 5,
+      "sessions": 2,
+      "users": 1,
+      "views": 2,
       "goldfish_views": 1,
       "downloads": 0,
       "research_downloads": 0,
       "vietnam": 1,
-      "abroad": 3,
+      "abroad": 0,
       "countries": [
-        {
-          "country": "United States",
-          "users": 2
-        },
-        {
-          "country": "Canada",
-          "users": 1
-        },
         {
           "country": "Vietnam",
           "users": 1
@@ -239,11 +156,99 @@
         }
       ]
     },
+    "7d": {
+      "sessions": 6,
+      "users": 5,
+      "views": 7,
+      "goldfish_views": 2,
+      "downloads": 0,
+      "research_downloads": 0,
+      "vietnam": 2,
+      "abroad": 3,
+      "countries": [
+        {
+          "country": "United States",
+          "users": 2
+        },
+        {
+          "country": "Vietnam",
+          "users": 2
+        },
+        {
+          "country": "Canada",
+          "users": 1
+        }
+      ],
+      "software": [
+        {
+          "event": "download_secureapp",
+          "name": "SecureApp",
+          "downloads": 0
+        },
+        {
+          "event": "download_master_server",
+          "name": "Master Server Protocol",
+          "downloads": 0
+        },
+        {
+          "event": "download_der_simulator",
+          "name": "DER Simulator",
+          "downloads": 0
+        },
+        {
+          "event": "download_microgrid_simulator",
+          "name": "Microgrid Simulator",
+          "downloads": 0
+        },
+        {
+          "event": "download_vpp_platform",
+          "name": "VPP Platform",
+          "downloads": 0
+        },
+        {
+          "event": "download_task_assignment_app",
+          "name": "App Giao Việc",
+          "downloads": 0
+        },
+        {
+          "event": "download_scan_network",
+          "name": "Scan Network",
+          "downloads": 0
+        },
+        {
+          "event": "download_flisr_log_analyzer",
+          "name": "FLISR Log Analyzer",
+          "downloads": 0
+        }
+      ],
+      "research": [
+        {
+          "event": "download_research_ieee2030_5",
+          "name": "IEEE 2030.11 & IEEE 2030.5 DERMS Research",
+          "downloads": 0
+        },
+        {
+          "event": "download_research_abess",
+          "name": "ABESS Reliability Paper",
+          "downloads": 0
+        },
+        {
+          "event": "download_research_flisr_ieee",
+          "name": "IEEE FLISR with DG Paper",
+          "downloads": 0
+        },
+        {
+          "event": "download_research_flisr_vn",
+          "name": "FLISR with Distributed Generation Paper",
+          "downloads": 0
+        }
+      ]
+    },
     "30d": {
-      "sessions": 46,
+      "sessions": 48,
       "users": 32,
-      "views": 132,
-      "goldfish_views": 74,
+      "views": 134,
+      "goldfish_views": 75,
       "downloads": 0,
       "research_downloads": 0,
       "vietnam": 6,
@@ -348,10 +353,10 @@
       ]
     },
     "all": {
-      "sessions": 246,
+      "sessions": 248,
       "users": 181,
-      "views": 635,
-      "goldfish_views": 74,
+      "views": 637,
+      "goldfish_views": 75,
       "downloads": 13,
       "research_downloads": 18,
       "vietnam": 30,
@@ -622,6 +627,14 @@
       "sessions": 1,
       "users": 1,
       "views": 1,
+      "software_downloads": 0,
+      "research_downloads": 0
+    },
+    {
+      "date": "20261221",
+      "sessions": 2,
+      "users": 1,
+      "views": 2,
       "software_downloads": 0,
       "research_downloads": 0
     }

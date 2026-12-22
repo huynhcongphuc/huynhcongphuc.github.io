@@ -2,7 +2,7 @@
   "source": "Google Analytics 4",
   "property_id": "287327003",
   "measurement_id": "G-GT3E67GPJM",
-  "updated_at": "2026-12-22T02:10:57.870283+00:00",
+  "updated_at": "2026-12-22T08:59:25.240992+00:00",
   "realtime": {
     "active_users": 0,
     "views": 0,
@@ -77,15 +77,20 @@
   },
   "periods": {
     "today": {
-      "sessions": 0,
-      "users": 0,
-      "views": 0,
+      "sessions": 1,
+      "users": 1,
+      "views": 1,
       "goldfish_views": 0,
       "downloads": 0,
       "research_downloads": 0,
       "vietnam": 0,
-      "abroad": 0,
-      "countries": [],
+      "abroad": 1,
+      "countries": [
+        {
+          "country": "United States",
+          "users": 1
+        }
+      ],
       "software": [
         {
           "event": "download_secureapp",
@@ -152,18 +157,18 @@
       ]
     },
     "7d": {
-      "sessions": 5,
-      "users": 4,
-      "views": 5,
+      "sessions": 6,
+      "users": 5,
+      "views": 6,
       "goldfish_views": 1,
       "downloads": 0,
       "research_downloads": 0,
       "vietnam": 1,
-      "abroad": 3,
+      "abroad": 4,
       "countries": [
         {
           "country": "United States",
-          "users": 2
+          "users": 3
         },
         {
           "country": "Canada",
@@ -240,18 +245,18 @@
       ]
     },
     "30d": {
-      "sessions": 48,
-      "users": 32,
-      "views": 134,
+      "sessions": 49,
+      "users": 33,
+      "views": 135,
       "goldfish_views": 75,
       "downloads": 0,
       "research_downloads": 0,
       "vietnam": 6,
-      "abroad": 27,
+      "abroad": 28,
       "countries": [
         {
           "country": "United States",
-          "users": 18
+          "users": 19
         },
         {
           "country": "Vietnam",
@@ -348,18 +353,18 @@
       ]
     },
     "all": {
-      "sessions": 248,
-      "users": 181,
-      "views": 637,
+      "sessions": 249,
+      "users": 182,
+      "views": 638,
       "goldfish_views": 75,
       "downloads": 13,
       "research_downloads": 18,
       "vietnam": 30,
-      "abroad": 153,
+      "abroad": 154,
       "countries": [
         {
           "country": "United States",
-          "users": 115
+          "users": 116
         },
         {
           "country": "Vietnam",
@@ -630,6 +635,14 @@
       "sessions": 2,
       "users": 1,
       "views": 2,
+      "software_downloads": 0,
+      "research_downloads": 0
+    },
+    {
+      "date": "20261222",
+      "sessions": 1,
+      "users": 1,
+      "views": 1,
       "software_downloads": 0,
       "research_downloads": 0
     }

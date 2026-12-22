@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T05:43:02.556011+00:00",
-  "mode": "0 international + 8 Vietnam | max age 12 months",
+  "updated_at": "2026-12-22T06:46:07.538368+00:00",
+  "mode": "0 international + 7 Vietnam | max age 12 months",
   "focus": [
     "Electrical Power System",
     "Electrical SCADA/EMS/DMS",
@@ -35,7 +35,7 @@
     },
     "Tạp chí Năng lượng Việt Nam": {
       "ok": true,
-      "available": 6,
+      "available": 5,
       "url": "https://nangluongvietnam.vn/"
     },
     "ICON": {
@@ -46,10 +46,26 @@
   },
   "items": [
     {
+      "title": "Tổng quan Hội nghị tổng kết năm 2026, triển khai nhiệm vụ năm 2027 của EVN",
+      "summary": "Ngày 21/12/2026, tại Hà Nội, Tập đoàn Điện lực Việt Nam (EVN) tổ chức Hội nghị tổng kết năm 2026, triển khai nhiệm vụ năm 2027. Hội nghị được tổ chức",
+      "url": "https://nangluongvietnam.vn/tong-quan-hoi-nghi-tong-ket-nam-2026-trien-khai-nhiem-vu-nam-2027-cua-evn-37075.html",
+      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/122026/22/05/972153700-2266380300926879-7479877612328946045-n20261222055513.jpg?rt=20261222055525?randTime=1797921538",
+      "source": "Tạp chí Năng lượng Việt Nam",
+      "source_url": "https://nangluongvietnam.vn/",
+      "published": "2026-12-22T06:05:12+07:00",
+      "published_label": "22/12/2026",
+      "tags": [
+        "power"
+      ],
+      "icon": "network",
+      "region": "vietnam",
+      "score": 6
+    },
+    {
       "title": "Đóng điện Trạm biến áp 220kV Châu Thành (An Giang) và đường dây đấu nối",
       "summary": "Vào lúc 3h03 phút, ngày 21/12/2026, Tổng công ty Truyền tải điện Quốc gia (EVNNPT), Ban Quản lý dự án các công trình điện miền Nam (SPMB) phối hợp cùn",
       "url": "https://nangluongvietnam.vn/dong-dien-tram-bien-ap-220kv-chau-thanh-an-giang-va-duong-day-dau-noi-37071.html",
-      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/122026/21/07/croped/anh22trambienapchauthanh2112202620261221075002.jpg?randTime=1797831245",
+      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/122026/21/07/croped/anh22trambienapchauthanh2112202620261221075002.jpg?randTime=1797921942",
       "source": "Tạp chí Năng lượng Việt Nam",
       "source_url": "https://nangluongvietnam.vn/",
       "published": "2026-12-21T07:53:08+07:00",
@@ -65,7 +81,7 @@
       "title": "Điện lực Hưng Nguyên (PC Nghệ An) cung cấp điện an toàn, ổn định cho Khu công nghiệp VSIP",
       "summary": "Điện lực Hưng Nguyên được Công ty Điện lực Nghệ An (PC Nghệ An) giao nhiệm vụ triển khai các phương án kỹ thuật đồng bộ, nhằm đảm bảo cung cấp điện an",
       "url": "https://nangluongvietnam.vn/dien-luc-hung-nguyen-pc-nghe-an-cung-cap-dien-an-toan-on-dinh-cho-khu-cong-nghiep-vsip-37059.html",
-      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/122026/17/10/1797412005453-9078851273602567982-9078851273602567982-57971cd524bba726e2c72bef6ebd651d20261217103533.jpg?randTime=1797831746",
+      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/122026/17/10/1797412005453-9078851273602567982-9078851273602567982-57971cd524bba726e2c72bef6ebd651d20261217103533.jpg?randTime=1797921944",
       "source": "Tạp chí Năng lượng Việt Nam",
       "source_url": "https://nangluongvietnam.vn/",
       "published": "2026-12-17T10:40:29+07:00",
@@ -81,7 +97,7 @@
       "title": "Đóng điện dự án nâng công suất Trạm biến áp 220kV Châu Thành (Cần Thơ)",
       "summary": "Vào lúc 23h10 phút, ngày 15/12/2026, Tổng công ty Truyền tải điện Quốc gia (EVNNPT), Công ty Truyền tải điện 4 (PTC4) phối hợp với Trung tâm Điều độ h",
       "url": "https://nangluongvietnam.vn/dong-dien-du-an-nang-cong-suat-tram-bien-ap-220kv-chau-thanh-can-tho-37055.html",
-      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/122026/16/10/croped/anh2chauthanh1612022620261216100328.jpg?randTime=1797831749",
+      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/122026/16/10/croped/anh2chauthanh1612022620261216100328.jpg?randTime=1797921943",
       "source": "Tạp chí Năng lượng Việt Nam",
       "source_url": "https://nangluongvietnam.vn/",
       "published": "2026-12-16T10:09:18+07:00",
@@ -98,7 +114,7 @@
       "title": "Nguồn điện LNG năm 2027 - Phân tích từ số liệu tổng kết công tác phối hợp điều độ khí - điện - đạm năm 2026",
       "summary": "Nhu cầu khí thiên nhiên hóa lỏng (LNG) nhập khẩu cho phát điện năm 2027 dự kiến đạt 5-5,3 tỷ m³ khí quy đổi, với sản lượng điện từ LNG có thể tăng gấp",
       "url": "https://nangluongvietnam.vn/nguon-dien-lng-nam-2027-phan-tich-tu-so-lieu-tong-ket-cong-tac-phoi-hop-dieu-do-khi-dien-dam-nam-2026-37046.html",
-      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/122026/11/06/in_social/h1-8220261211062052.jpg?randTime=1797831751",
+      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/122026/11/06/in_social/h1-8220261211062052.jpg?randTime=1797921951",
       "source": "Tạp chí Năng lượng Việt Nam",
       "source_url": "https://nangluongvietnam.vn/",
       "published": "2026-12-16T05:44:24+07:00",
@@ -109,38 +125,6 @@
       "icon": "network",
       "region": "vietnam",
       "score": 9
-    },
-    {
-      "title": "Gắn biển công trình nâng công suất Trạm biến áp 500kV Di Linh",
-      "summary": "Ngày 15/12/2026, Tổng công ty Truyền tải điện Quốc gia (EVNNPT) tổ chức Lễ gắn biển công trình nâng công suất Trạm biến áp (TBA) 500 kV Di Linh (thuộc",
-      "url": "https://nangluongvietnam.vn/gan-bien-cong-trinh-nang-cong-suat-tram-bien-ap-500kv-di-linh-37050.html",
-      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/122026/15/14/in_social/anh12dilinh1512202620261215140623.jpg?randTime=1797831752",
-      "source": "Tạp chí Năng lượng Việt Nam",
-      "source_url": "https://nangluongvietnam.vn/",
-      "published": "2026-12-15T14:11:34+07:00",
-      "published_label": "15/12/2026",
-      "tags": [
-        "power"
-      ],
-      "icon": "network",
-      "region": "vietnam",
-      "score": 8
-    },
-    {
-      "title": "GG Power tiên phong công nghệ lưu trữ năng lượng (BESS) Made in Vietnam",
-      "summary": "Ngày 28/11/2026, tại Hưng Yên, GG Power tổ chức tọa đàm báo chí về năng lượng tái tạo; đồng thời giới thiệu 3 dòng pin lưu trữ dành cho hộ gia đình: E",
-      "url": "https://nangluongvietnam.vn/gg-power-tien-phong-cong-nghe-luu-tru-nang-luong-bess-made-in-vietnam-36976.html",
-      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/112026/30/08/935906916-122195915120640257-4381017624525936182-n20261130083352.jpg?rt=20261130083403?randTime=1797831768",
-      "source": "Tạp chí Năng lượng Việt Nam",
-      "source_url": "https://nangluongvietnam.vn/",
-      "published": "2026-11-30T08:45:40+07:00",
-      "published_label": "30/11/2026",
-      "tags": [
-        "power"
-      ],
-      "icon": "network",
-      "region": "vietnam",
-      "score": 19
     },
     {
       "title": "CHINT giới thiệu hệ sinh thái giải pháp lưới điện thông minh, mở rộng hợp tác kỹ thuật với EVNNPC",

@@ -2,7 +2,7 @@
   "source": "Google Analytics 4",
   "property_id": "287327003",
   "measurement_id": "G-GT3E67GPJM",
-  "updated_at": "2026-12-22T16:38:54.049104+00:00",
+  "updated_at": "2026-12-22T21:41:21.582964+00:00",
   "realtime": {
     "active_users": 0,
     "views": 0,
@@ -77,20 +77,15 @@
   },
   "periods": {
     "today": {
-      "sessions": 1,
-      "users": 1,
-      "views": 1,
+      "sessions": 0,
+      "users": 0,
+      "views": 0,
       "goldfish_views": 0,
       "downloads": 0,
       "research_downloads": 0,
       "vietnam": 0,
-      "abroad": 1,
-      "countries": [
-        {
-          "country": "United States",
-          "users": 1
-        }
-      ],
+      "abroad": 0,
+      "countries": [],
       "software": [
         {
           "event": "download_secureapp",
@@ -157,22 +152,18 @@
       ]
     },
     "7d": {
-      "sessions": 6,
-      "users": 5,
-      "views": 6,
+      "sessions": 4,
+      "users": 3,
+      "views": 4,
       "goldfish_views": 1,
       "downloads": 0,
       "research_downloads": 0,
       "vietnam": 1,
-      "abroad": 4,
+      "abroad": 2,
       "countries": [
         {
           "country": "United States",
-          "users": 3
-        },
-        {
-          "country": "Canada",
-          "users": 1
+          "users": 2
         },
         {
           "country": "Vietnam",
@@ -245,18 +236,18 @@
       ]
     },
     "30d": {
-      "sessions": 49,
-      "users": 33,
-      "views": 135,
+      "sessions": 47,
+      "users": 31,
+      "views": 133,
       "goldfish_views": 75,
       "downloads": 0,
       "research_downloads": 0,
       "vietnam": 6,
-      "abroad": 28,
+      "abroad": 26,
       "countries": [
         {
           "country": "United States",
-          "users": 19
+          "users": 17
         },
         {
           "country": "Vietnam",
@@ -470,14 +461,6 @@
     }
   },
   "daily": [
-    {
-      "date": "20261123",
-      "sessions": 2,
-      "users": 2,
-      "views": 2,
-      "software_downloads": 0,
-      "research_downloads": 0
-    },
     {
       "date": "20261124",
       "sessions": 1,

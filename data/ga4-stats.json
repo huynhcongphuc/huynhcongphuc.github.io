@@ -2,7 +2,7 @@
   "source": "Google Analytics 4",
   "property_id": "287327003",
   "measurement_id": "G-GT3E67GPJM",
-  "updated_at": "2026-12-26T18:19:35.301823+00:00",
+  "updated_at": "2026-12-26T22:11:52.875429+00:00",
   "realtime": {
     "active_users": 0,
     "views": 0,
@@ -152,21 +152,21 @@
       ]
     },
     "7d": {
-      "sessions": 3,
-      "users": 2,
-      "views": 3,
-      "goldfish_views": 1,
-      "downloads": 0,
+      "sessions": 5,
+      "users": 4,
+      "views": 13,
+      "goldfish_views": 2,
+      "downloads": 2,
       "research_downloads": 0,
-      "vietnam": 1,
+      "vietnam": 3,
       "abroad": 1,
       "countries": [
         {
-          "country": "United States",
-          "users": 1
+          "country": "Vietnam",
+          "users": 3
         },
         {
-          "country": "Vietnam",
+          "country": "United States",
           "users": 1
         }
       ],
@@ -184,7 +184,7 @@
         {
           "event": "download_der_simulator",
           "name": "DER Simulator",
-          "downloads": 0
+          "downloads": 1
         },
         {
           "event": "download_microgrid_simulator",
@@ -199,7 +199,7 @@
         {
           "event": "download_task_assignment_app",
           "name": "App Giao Việc",
-          "downloads": 0
+          "downloads": 1
         },
         {
           "event": "download_scan_network",
@@ -236,13 +236,13 @@
       ]
     },
     "30d": {
-      "sessions": 44,
-      "users": 28,
-      "views": 130,
-      "goldfish_views": 75,
-      "downloads": 0,
+      "sessions": 46,
+      "users": 30,
+      "views": 140,
+      "goldfish_views": 76,
+      "downloads": 2,
       "research_downloads": 0,
-      "vietnam": 6,
+      "vietnam": 8,
       "abroad": 23,
       "countries": [
         {
@@ -251,7 +251,7 @@
         },
         {
           "country": "Vietnam",
-          "users": 6
+          "users": 8
         },
         {
           "country": "France",
@@ -292,7 +292,7 @@
         {
           "event": "download_der_simulator",
           "name": "DER Simulator",
-          "downloads": 0
+          "downloads": 1
         },
         {
           "event": "download_microgrid_simulator",
@@ -307,7 +307,7 @@
         {
           "event": "download_task_assignment_app",
           "name": "App Giao Việc",
-          "downloads": 0
+          "downloads": 1
         },
         {
           "event": "download_scan_network",
@@ -344,13 +344,13 @@
       ]
     },
     "all": {
-      "sessions": 249,
-      "users": 182,
-      "views": 638,
-      "goldfish_views": 75,
-      "downloads": 13,
+      "sessions": 251,
+      "users": 184,
+      "views": 648,
+      "goldfish_views": 76,
+      "downloads": 15,
       "research_downloads": 18,
-      "vietnam": 30,
+      "vietnam": 32,
       "abroad": 154,
       "countries": [
         {
@@ -359,7 +359,7 @@
         },
         {
           "country": "Vietnam",
-          "users": 30
+          "users": 32
         },
         {
           "country": "Unknown",
@@ -408,7 +408,7 @@
         {
           "event": "download_der_simulator",
           "name": "DER Simulator",
-          "downloads": 1
+          "downloads": 2
         },
         {
           "event": "download_microgrid_simulator",
@@ -423,7 +423,7 @@
         {
           "event": "download_task_assignment_app",
           "name": "App Giao Việc",
-          "downloads": 0
+          "downloads": 1
         },
         {
           "event": "download_scan_network",
@@ -611,6 +611,14 @@
       "users": 1,
       "views": 1,
       "software_downloads": 0,
+      "research_downloads": 0
+    },
+    {
+      "date": "20261226",
+      "sessions": 2,
+      "users": 2,
+      "views": 10,
+      "software_downloads": 2,
       "research_downloads": 0
     }
   ]

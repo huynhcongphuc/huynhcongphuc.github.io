@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T06:02:37.441677+00:00",
-  "mode": "0 international + 7 Vietnam | max age 12 months",
+  "updated_at": "2026-12-26T05:55:45.794467+00:00",
+  "mode": "0 international + 8 Vietnam | max age 12 months",
   "focus": [
     "Electrical Power System",
     "Electrical SCADA/EMS/DMS",
@@ -35,7 +35,7 @@
     },
     "Tạp chí Năng lượng Việt Nam": {
       "ok": true,
-      "available": 5,
+      "available": 6,
       "url": "https://nangluongvietnam.vn/"
     },
     "ICON": {
@@ -46,10 +46,26 @@
   },
   "items": [
     {
+      "title": "EVNGENCO3 khởi động hai dự án điện mặt trời nổi trên hồ Thủy điện Buôn Kuốp và Srêpốk 3 (tại Lâm Đồng)",
+      "summary": "Hai dự án điện mặt trời trên hồ thủy điện Buôn Kuốp và Srêpốk 3 có tổng công suất 187 MW kết hợp hệ thống pin lưu trữ năng lượng (BESS), dự kiến cung",
+      "url": "https://nangluongvietnam.vn/evngenco3-khoi-dong-hai-du-an-dien-mat-troi-noi-tren-ho-thuy-dien-buon-kuop-va-srepok-3-tai-lam-dong-37106.html",
+      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/122026/26/08/in_social/251226nghithuckhoidong-edit-2026122517555731820261226085124.8375610.jpg?randTime=1798264177",
+      "source": "Tạp chí Năng lượng Việt Nam",
+      "source_url": "https://nangluongvietnam.vn/",
+      "published": "2026-12-26T08:55:58+07:00",
+      "published_label": "26/12/2026",
+      "tags": [
+        "power"
+      ],
+      "icon": "network",
+      "region": "vietnam",
+      "score": 11
+    },
+    {
       "title": "Huawei Digital Power - Giải pháp điện mặt trời kết hợp lưu trữ năng lượng thông minh dành cho công nghiệp và thương mại",
       "summary": "Trong bối cảnh nhu cầu sử dụng năng lượng xanh ngày càng gia tăng, điện mặt trời kết hợp hệ thống lưu trữ năng lượng (PV + ESS) đang trở thành giải ph",
       "url": "https://nangluongvietnam.vn/huawei-digital-power-giai-phap-dien-mat-troi-ket-hop-luu-tru-nang-luong-thong-minh-danh-cho-cong-nghiep-va-thuong-mai-37103.html",
-      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/122026/25/10/in_social/h120261225101502.jpg?randTime=1798178496",
+      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/122026/25/10/in_social/h120261225101502.jpg?randTime=1798264273",
       "source": "Tạp chí Năng lượng Việt Nam",
       "source_url": "https://nangluongvietnam.vn/",
       "published": "2026-12-25T10:18:38+07:00",
@@ -65,7 +81,7 @@
       "title": "Phê duyệt Danh mục công trình lưới điện cấp bách giai đoạn 2026-2030",
       "summary": "Thông tin từ Cục Thông tin và Truyền thông Chính phủ cho biết: Phó Thủ tướng Thường trực Chính phủ Phạm Gia Túc vừa ký Quyết định số 2581/QĐ-TTg ngày",
       "url": "https://nangluongvietnam.vn/phe-duyet-danh-muc-cong-trinh-luoi-dien-cap-bach-giai-doan-2026-2030-37102.html",
-      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/122026/25/10/in_social/32-n20261225100945.jpg?randTime=1798178503",
+      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/122026/25/10/in_social/32-n20261225100945.jpg?randTime=1798264274",
       "source": "Tạp chí Năng lượng Việt Nam",
       "source_url": "https://nangluongvietnam.vn/",
       "published": "2026-12-25T10:10:44+07:00",
@@ -81,7 +97,7 @@
       "title": "EVNGENCO1 và NSMO đánh giá kết quả phối hợp vận hành hệ thống điện năm 2026, nhiệm vụ 2027",
       "summary": "Nhằm đánh giá kết quả phối hợp vận hành hệ thống điện năm 2026 và trao đổi các giải pháp thực hiện nhiệm vụ năm 2027, Tổng công ty Phát điện 1 (EVNGEN",
       "url": "https://nangluongvietnam.vn/evngenco1-va-nsmo-danh-gia-ket-qua-phoi-hop-van-hanh-he-thong-dien-nam-2026-nhiem-vu-2027-37101.html",
-      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/122026/25/08/in_social/ncc0382420261225085102.jpg?randTime=1798177957",
+      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/122026/25/08/in_social/ncc0382420261225085102.jpg?randTime=1798264530",
       "source": "Tạp chí Năng lượng Việt Nam",
       "source_url": "https://nangluongvietnam.vn/",
       "published": "2026-12-25T08:55:16+07:00",
@@ -97,7 +113,7 @@
       "title": "Tình hình triển khai dự án mở rộng Nhà máy Thủy điện Tuyên Quang (cập nhật 24/12/2026)",
       "summary": "Thông tin từ Tập đoàn Điện lực Việt Nam (EVN) cho biết, hiện dự án Nhà máy Thủy điện Tuyên Quang mở rộng đang trong quá trình hoàn thiện báo cáo nghiê",
       "url": "https://nangluongvietnam.vn/tinh-hinh-trien-khai-du-an-mo-rong-nha-may-thuy-dien-tuyen-quang-cap-nhat-24122026-37087.html",
-      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/122026/24/06/in_social/769175295-893979493360847-951349707019675060-n20261224062422.jpg?randTime=1798178512",
+      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/122026/24/06/in_social/769175295-893979493360847-951349707019675060-n20261224062422.jpg?randTime=1798264536",
       "source": "Tạp chí Năng lượng Việt Nam",
       "source_url": "https://nangluongvietnam.vn/",
       "published": "2026-12-24T06:28:33+07:00",
@@ -113,7 +129,7 @@
       "title": "Đóng điện Trạm biến áp 220kV Sầm Sơn, tăng cường bảo đảm điện cho tỉnh Thanh Hóa",
       "summary": "Vào lúc 15h20 phút, ngày 23/12/2026, Tổng công ty Truyền tải điện Quốc gia (EVNNPT), Ban Quản lý dự án các công trình điện miền Trung (CPMB) phối hợp",
       "url": "https://nangluongvietnam.vn/dong-dien-tram-bien-ap-220kv-sam-son-tang-cuong-bao-dam-dien-cho-tinh-thanh-hoa-37089.html",
-      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/122026/24/07/in_social/anh1samsondongdien2312202620261224073515.jpg?randTime=1798178469",
+      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/122026/24/07/in_social/anh1samsondongdien2312202620261224073515.jpg?randTime=1798264280",
       "source": "Tạp chí Năng lượng Việt Nam",
       "source_url": "https://nangluongvietnam.vn/",
       "published": "2026-12-24T06:19:36+07:00",

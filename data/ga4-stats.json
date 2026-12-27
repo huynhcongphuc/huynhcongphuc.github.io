@@ -2,7 +2,7 @@
   "source": "Google Analytics 4",
   "property_id": "287327003",
   "measurement_id": "G-GT3E67GPJM",
-  "updated_at": "2026-12-27T14:53:24.607229+00:00",
+  "updated_at": "2026-12-27T19:27:25.663369+00:00",
   "realtime": {
     "active_users": 0,
     "views": 0,
@@ -77,24 +77,15 @@
   },
   "periods": {
     "today": {
-      "sessions": 2,
-      "users": 2,
-      "views": 3,
-      "goldfish_views": 1,
+      "sessions": 0,
+      "users": 0,
+      "views": 0,
+      "goldfish_views": 0,
       "downloads": 0,
       "research_downloads": 0,
-      "vietnam": 1,
-      "abroad": 1,
-      "countries": [
-        {
-          "country": "France",
-          "users": 1
-        },
-        {
-          "country": "Vietnam",
-          "users": 1
-        }
-      ],
+      "vietnam": 0,
+      "abroad": 0,
+      "countries": [],
       "software": [
         {
           "event": "download_secureapp",
@@ -161,18 +152,18 @@
       ]
     },
     "7d": {
-      "sessions": 7,
-      "users": 6,
-      "views": 16,
-      "goldfish_views": 3,
+      "sessions": 5,
+      "users": 5,
+      "views": 14,
+      "goldfish_views": 2,
       "downloads": 2,
       "research_downloads": 0,
-      "vietnam": 4,
+      "vietnam": 3,
       "abroad": 2,
       "countries": [
         {
           "country": "Vietnam",
-          "users": 4
+          "users": 3
         },
         {
           "country": "France",
@@ -249,18 +240,18 @@
       ]
     },
     "30d": {
-      "sessions": 48,
-      "users": 32,
-      "views": 143,
+      "sessions": 46,
+      "users": 30,
+      "views": 141,
       "goldfish_views": 77,
       "downloads": 2,
       "research_downloads": 0,
       "vietnam": 9,
-      "abroad": 24,
+      "abroad": 22,
       "countries": [
         {
           "country": "United States",
-          "users": 14
+          "users": 13
         },
         {
           "country": "Vietnam",
@@ -269,10 +260,6 @@
         {
           "country": "France",
           "users": 5
-        },
-        {
-          "country": "Brazil",
-          "users": 1
         },
         {
           "country": "Canada",
@@ -474,14 +461,6 @@
     }
   },
   "daily": [
-    {
-      "date": "20261128",
-      "sessions": 2,
-      "users": 2,
-      "views": 2,
-      "software_downloads": 0,
-      "research_downloads": 0
-    },
     {
       "date": "20261129",
       "sessions": 1,

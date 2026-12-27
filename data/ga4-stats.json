@@ -2,7 +2,7 @@
   "source": "Google Analytics 4",
   "property_id": "287327003",
   "measurement_id": "G-GT3E67GPJM",
-  "updated_at": "2026-12-26T22:11:52.875429+00:00",
+  "updated_at": "2026-12-27T01:38:40.611389+00:00",
   "realtime": {
     "active_users": 0,
     "views": 0,
@@ -77,15 +77,20 @@
   },
   "periods": {
     "today": {
-      "sessions": 0,
-      "users": 0,
-      "views": 0,
+      "sessions": 1,
+      "users": 1,
+      "views": 1,
       "goldfish_views": 0,
       "downloads": 0,
       "research_downloads": 0,
       "vietnam": 0,
-      "abroad": 0,
-      "countries": [],
+      "abroad": 1,
+      "countries": [
+        {
+          "country": "France",
+          "users": 1
+        }
+      ],
       "software": [
         {
           "event": "download_secureapp",
@@ -152,18 +157,22 @@
       ]
     },
     "7d": {
-      "sessions": 5,
-      "users": 4,
-      "views": 13,
+      "sessions": 6,
+      "users": 5,
+      "views": 14,
       "goldfish_views": 2,
       "downloads": 2,
       "research_downloads": 0,
       "vietnam": 3,
-      "abroad": 1,
+      "abroad": 2,
       "countries": [
         {
           "country": "Vietnam",
           "users": 3
+        },
+        {
+          "country": "France",
+          "users": 1
         },
         {
           "country": "United States",
@@ -236,14 +245,14 @@
       ]
     },
     "30d": {
-      "sessions": 46,
-      "users": 30,
-      "views": 140,
+      "sessions": 47,
+      "users": 31,
+      "views": 141,
       "goldfish_views": 76,
       "downloads": 2,
       "research_downloads": 0,
       "vietnam": 8,
-      "abroad": 23,
+      "abroad": 24,
       "countries": [
         {
           "country": "United States",
@@ -255,7 +264,7 @@
         },
         {
           "country": "France",
-          "users": 4
+          "users": 5
         },
         {
           "country": "Brazil",
@@ -344,14 +353,14 @@
       ]
     },
     "all": {
-      "sessions": 251,
-      "users": 184,
-      "views": 648,
+      "sessions": 252,
+      "users": 185,
+      "views": 649,
       "goldfish_views": 76,
       "downloads": 15,
       "research_downloads": 18,
       "vietnam": 32,
-      "abroad": 154,
+      "abroad": 155,
       "countries": [
         {
           "country": "United States",
@@ -367,7 +376,7 @@
         },
         {
           "country": "France",
-          "users": 6
+          "users": 7
         },
         {
           "country": "United Kingdom",
@@ -619,6 +628,14 @@
       "users": 2,
       "views": 10,
       "software_downloads": 2,
+      "research_downloads": 0
+    },
+    {
+      "date": "20261227",
+      "sessions": 1,
+      "users": 1,
+      "views": 1,
+      "software_downloads": 0,
       "research_downloads": 0
     }
   ]

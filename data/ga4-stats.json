@@ -2,7 +2,7 @@
   "source": "Google Analytics 4",
   "property_id": "287327003",
   "measurement_id": "G-GT3E67GPJM",
-  "updated_at": "2026-12-28T02:52:45.201268+00:00",
+  "updated_at": "2026-12-28T10:52:34.819503+00:00",
   "realtime": {
     "active_users": 0,
     "views": 0,
@@ -77,15 +77,20 @@
   },
   "periods": {
     "today": {
-      "sessions": 0,
-      "users": 0,
-      "views": 0,
+      "sessions": 1,
+      "users": 1,
+      "views": 3,
       "goldfish_views": 0,
       "downloads": 0,
       "research_downloads": 0,
-      "vietnam": 0,
+      "vietnam": 1,
       "abroad": 0,
-      "countries": [],
+      "countries": [
+        {
+          "country": "Vietnam",
+          "users": 1
+        }
+      ],
       "software": [
         {
           "event": "download_secureapp",
@@ -152,18 +157,18 @@
       ]
     },
     "7d": {
-      "sessions": 5,
-      "users": 5,
-      "views": 14,
+      "sessions": 6,
+      "users": 6,
+      "views": 17,
       "goldfish_views": 2,
       "downloads": 2,
       "research_downloads": 0,
-      "vietnam": 3,
+      "vietnam": 4,
       "abroad": 2,
       "countries": [
         {
           "country": "Vietnam",
-          "users": 3
+          "users": 4
         },
         {
           "country": "France",
@@ -240,9 +245,9 @@
       ]
     },
     "30d": {
-      "sessions": 46,
+      "sessions": 47,
       "users": 30,
-      "views": 141,
+      "views": 144,
       "goldfish_views": 77,
       "downloads": 2,
       "research_downloads": 0,
@@ -344,9 +349,9 @@
       ]
     },
     "all": {
-      "sessions": 253,
+      "sessions": 254,
       "users": 185,
-      "views": 651,
+      "views": 654,
       "goldfish_views": 77,
       "downloads": 15,
       "research_downloads": 18,
@@ -617,6 +622,14 @@
       "date": "20261227",
       "sessions": 2,
       "users": 2,
+      "views": 3,
+      "software_downloads": 0,
+      "research_downloads": 0
+    },
+    {
+      "date": "20261228",
+      "sessions": 1,
+      "users": 1,
       "views": 3,
       "software_downloads": 0,
       "research_downloads": 0

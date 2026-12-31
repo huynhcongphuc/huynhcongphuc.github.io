@@ -2,7 +2,7 @@
   "source": "Google Analytics 4",
   "property_id": "287327003",
   "measurement_id": "G-GT3E67GPJM",
-  "updated_at": "2026-12-31T09:47:25.934487+00:00",
+  "updated_at": "2026-12-31T17:33:28.059611+00:00",
   "realtime": {
     "active_users": 0,
     "views": 0,
@@ -236,22 +236,22 @@
       ]
     },
     "30d": {
-      "sessions": 45,
-      "users": 28,
-      "views": 142,
+      "sessions": 41,
+      "users": 24,
+      "views": 138,
       "goldfish_views": 77,
       "downloads": 2,
       "research_downloads": 0,
       "vietnam": 9,
-      "abroad": 20,
+      "abroad": 16,
       "countries": [
-        {
-          "country": "United States",
-          "users": 11
-        },
         {
           "country": "Vietnam",
           "users": 9
+        },
+        {
+          "country": "United States",
+          "users": 7
         },
         {
           "country": "France",
@@ -457,14 +457,6 @@
     }
   },
   "daily": [
-    {
-      "date": "20261202",
-      "sessions": 4,
-      "users": 4,
-      "views": 4,
-      "software_downloads": 0,
-      "research_downloads": 0
-    },
     {
       "date": "20261203",
       "sessions": 4,

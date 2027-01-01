@@ -2,7 +2,7 @@
   "source": "Google Analytics 4",
   "property_id": "287327003",
   "measurement_id": "G-GT3E67GPJM",
-  "updated_at": "2027-01-01T11:43:55.349682+00:00",
+  "updated_at": "2027-01-01T19:05:08.599420+00:00",
   "realtime": {
     "active_users": 0,
     "views": 0,
@@ -152,21 +152,25 @@
       ]
     },
     "7d": {
-      "sessions": 6,
-      "users": 5,
-      "views": 17,
-      "goldfish_views": 2,
-      "downloads": 2,
+      "sessions": 5,
+      "users": 4,
+      "views": 8,
+      "goldfish_views": 1,
+      "downloads": 0,
       "research_downloads": 0,
-      "vietnam": 4,
-      "abroad": 1,
+      "vietnam": 2,
+      "abroad": 2,
       "countries": [
         {
           "country": "Vietnam",
-          "users": 4
+          "users": 2
         },
         {
           "country": "France",
+          "users": 1
+        },
+        {
+          "country": "United States",
           "users": 1
         }
       ],
@@ -184,7 +188,7 @@
         {
           "event": "download_der_simulator",
           "name": "DER Simulator",
-          "downloads": 1
+          "downloads": 0
         },
         {
           "event": "download_microgrid_simulator",
@@ -199,7 +203,7 @@
         {
           "event": "download_task_assignment_app",
           "name": "App Giao Việc",
-          "downloads": 1
+          "downloads": 0
         },
         {
           "event": "download_scan_network",
@@ -236,22 +240,22 @@
       ]
     },
     "30d": {
-      "sessions": 41,
+      "sessions": 38,
       "users": 24,
-      "views": 138,
-      "goldfish_views": 77,
+      "views": 117,
+      "goldfish_views": 68,
       "downloads": 2,
       "research_downloads": 0,
-      "vietnam": 9,
-      "abroad": 16,
+      "vietnam": 8,
+      "abroad": 17,
       "countries": [
         {
-          "country": "Vietnam",
-          "users": 9
+          "country": "United States",
+          "users": 8
         },
         {
-          "country": "United States",
-          "users": 7
+          "country": "Vietnam",
+          "users": 8
         },
         {
           "country": "France",
@@ -340,18 +344,18 @@
       ]
     },
     "all": {
-      "sessions": 255,
-      "users": 185,
-      "views": 655,
+      "sessions": 256,
+      "users": 186,
+      "views": 656,
       "goldfish_views": 77,
       "downloads": 15,
       "research_downloads": 18,
       "vietnam": 32,
-      "abroad": 155,
+      "abroad": 156,
       "countries": [
         {
           "country": "United States",
-          "users": 116
+          "users": 117
         },
         {
           "country": "Vietnam",
@@ -457,14 +461,6 @@
     }
   },
   "daily": [
-    {
-      "date": "20261203",
-      "sessions": 4,
-      "users": 2,
-      "views": 22,
-      "software_downloads": 0,
-      "research_downloads": 0
-    },
     {
       "date": "20261204",
       "sessions": 9,
@@ -590,6 +586,14 @@
       "sessions": 2,
       "users": 1,
       "views": 4,
+      "software_downloads": 0,
+      "research_downloads": 0
+    },
+    {
+      "date": "20270101",
+      "sessions": 1,
+      "users": 1,
+      "views": 1,
       "software_downloads": 0,
       "research_downloads": 0
     }

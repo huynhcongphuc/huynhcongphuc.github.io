@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T06:25:18.524972+00:00",
+  "updated_at": "2027-01-01T06:57:22.515571+00:00",
   "mode": "1 international + 10 Vietnam | max age 12 months",
   "focus": [
     "Electrical Power System",
@@ -19,7 +19,7 @@
       "url": "https://edition.cnn.com/business/tech"
     },
     "EVN": {
-      "ok": true,
+      "ok": false,
       "available": 0,
       "url": "https://www.evn.com.vn/"
     },
@@ -62,10 +62,58 @@
       "score": 17
     },
     {
+      "title": "Lãnh đạo tỉnh An Giang và EVNSPC kiểm tra tiến độ các công trình lưới điện phục vụ APEC 2027",
+      "summary": "Chiều 31/12/2026 (ngay trước thềm kỳ nghỉ Tết Dương lịch 2027), ông Đinh Văn Nơi - Phó Bí thư Tỉnh ủy An Giang, Bí thư Đảng ủy đặc khu Phú Quốc và ông",
+      "url": "https://nangluongvietnam.vn/lanh-dao-tinh-an-giang-va-evnspc-kiem-tra-tien-do-cac-cong-trinh-luoi-dien-phuc-vu-apec-2027-37132.html",
+      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2027/012027/01/09/croped/1798767183806-1314476479261232875-1314476479261232875-91cfb086eef951f7dbfe2454bc3621a720270101091112.jpg?randTime=1798786121",
+      "source": "Tạp chí Năng lượng Việt Nam",
+      "source_url": "https://nangluongvietnam.vn/",
+      "published": "2027-01-01T09:21:08+07:00",
+      "published_label": "01/01/2027",
+      "tags": [
+        "power"
+      ],
+      "icon": "network",
+      "region": "vietnam",
+      "score": 8
+    },
+    {
+      "title": "Hội nghị tổng kết năm 2026, triển khai nhiệm vụ 2027 của Tổng công ty Điện lực miền Nam",
+      "summary": "Tổng công ty Điện lực miền Nam (EVNSPC) tổ chức Hội nghị tổng kết năm 2026, triển khai nhiệm vụ năm 2027.",
+      "url": "https://nangluongvietnam.vn/hoi-nghi-tong-ket-nam-2026-trien-khai-nhiem-vu-2027-cua-tong-cong-ty-dien-luc-mien-nam-37129.html",
+      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/122026/31/15/in_social/img-6336120261231153951.1854120.jpg?randTime=1798786620",
+      "source": "Tạp chí Năng lượng Việt Nam",
+      "source_url": "https://nangluongvietnam.vn/",
+      "published": "2026-12-31T15:49:42+07:00",
+      "published_label": "31/12/2026",
+      "tags": [
+        "power"
+      ],
+      "icon": "network",
+      "region": "vietnam",
+      "score": 6
+    },
+    {
+      "title": "Triển khai thi công Cụm dự án lưới điện truyền tải tại Quảng Trị",
+      "summary": "Ngày 31/12/2026, tại xã Cam Lộ, tỉnh Quảng Trị, Tập đoàn Điện lực Việt Nam (EVN), Ban QLDA Điện 1 đã tổ chức Lễ triển khai thi công cụm dự án truyền t",
+      "url": "https://nangluongvietnam.vn/trien-khai-thi-cong-cum-du-an-luoi-dien-truyen-tai-tai-quang-tri-37128.html",
+      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/122026/31/13/in_social/rrrr20261231132547.jpg?randTime=1798786619",
+      "source": "Tạp chí Năng lượng Việt Nam",
+      "source_url": "https://nangluongvietnam.vn/",
+      "published": "2026-12-31T13:27:29+07:00",
+      "published_label": "31/12/2026",
+      "tags": [
+        "power"
+      ],
+      "icon": "network",
+      "region": "vietnam",
+      "score": 14
+    },
+    {
       "title": "Diễn đàn “Thách thức nguồn cung nhiên liệu, thời tiết cực đoan và các kịch bản cung ứng điện năm 2027-2028”",
       "summary": "Ngày 29/12/2026, tại Hà Nội, dưới sự chủ trì của Hiệp hội Năng lượng Việt Nam phối hợp với Cục Điện lực (Bộ Công Thương), Tạp chí Năng lượng Việt Nam",
       "url": "https://nangluongvietnam.vn/dien-dan-thach-thuc-nguon-cung-nhien-lieu-thoi-tiet-cuc-doan-va-cac-kich-ban-cung-ung-dien-nam-2027-2028-37125.html",
-      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/122026/31/07/in_social/120261231071817.jpg?randTime=1798697911",
+      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/122026/31/07/in_social/120261231071817.jpg?randTime=1798786396",
       "source": "Tạp chí Năng lượng Việt Nam",
       "source_url": "https://nangluongvietnam.vn/",
       "published": "2026-12-31T09:27:46+07:00",
@@ -78,26 +126,10 @@
       "score": 9
     },
     {
-      "title": "Triển khai thi công dự án Trạm biến áp 500kV Krông Buk (Đắk Lắk) và đấu nối",
-      "summary": "Ngày 28/12/2026, tại tỉnh Đắk Lắk, Tổng công ty Truyền tải điện Quốc gia (EVNNPT) và Ban Quản lý dự án các công trình điện miền Trung (CPMB) phối hợp",
-      "url": "https://nangluongvietnam.vn/trien-khai-thi-cong-du-an-tram-bien-ap-500kv-krong-buk-dak-lak-va-dau-noi-37114.html",
-      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/122026/28/09/in_social/anh1khoicong2812202620261228091704.jpg?randTime=1798698126",
-      "source": "Tạp chí Năng lượng Việt Nam",
-      "source_url": "https://nangluongvietnam.vn/",
-      "published": "2026-12-30T13:22:52+07:00",
-      "published_label": "30/12/2026",
-      "tags": [
-        "power"
-      ],
-      "icon": "network",
-      "region": "vietnam",
-      "score": 8
-    },
-    {
       "title": "Công bố hệ số PVout lý thuyết (sản lượng điện mặt trời) tại 34 tỉnh, thành phố năm 2027",
       "summary": "Tập đoàn Điện lực Việt Nam (EVN) vừa công bố công khai hệ số PVout lý thuyết của từng tháng trong năm 2027 tại 34 tỉnh, thành phố trực thuộc trung ươn",
       "url": "https://nangluongvietnam.vn/cong-bo-he-so-pvout-ly-thuyet-san-luong-dien-mat-troi-tai-34-tinh-thanh-pho-nam-2027-37115.html",
-      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/122026/30/07/in_social/220261230072315.jpg?randTime=1798698312",
+      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/122026/30/07/in_social/220261230072315.jpg?randTime=1798786635",
       "source": "Tạp chí Năng lượng Việt Nam",
       "source_url": "https://nangluongvietnam.vn/",
       "published": "2026-12-30T06:39:34+07:00",
@@ -113,7 +145,7 @@
       "title": "Điện mặt trời nổi trên hồ thủy điện và lợi thế cân bằng, điều tiết ngay tại nguồn phát",
       "summary": "Trong bối cảnh tỷ trọng năng lượng tái tạo ngày càng tăng, yêu cầu cân bằng cung - cầu và điều tiết công suất đang trở thành thách thức lớn đối với hệ",
       "url": "https://nangluongvietnam.vn/dien-mat-troi-noi-tren-ho-thuy-dien-va-loi-the-can-bang-dieu-tiet-ngay-tai-nguon-phat-37095.html",
-      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/122026/28/06/in_social/22220261228063114.jpg?randTime=1798698300",
+      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/122026/28/06/in_social/22220261228063114.jpg?randTime=1798786123",
       "source": "Tạp chí Năng lượng Việt Nam",
       "source_url": "https://nangluongvietnam.vn/",
       "published": "2026-12-30T04:58:41+07:00",
@@ -126,26 +158,10 @@
       "score": 8
     },
     {
-      "title": "PV Power tổng kết hoạt động sản xuất, kinh doanh năm 2026 và triển khai kế hoạch 2027",
-      "summary": "Ngày 25/12/2026, tại Hà Nội, Tổng công ty Điện lực Dầu khí Việt Nam - CTCP (PV Power - đơn vị thành viên PetroVietnam) đã tổ chức Hội nghị tổng kết ho",
-      "url": "https://nangluongvietnam.vn/pv-power-tong-ket-hoat-dong-san-xuat-kinh-doanh-nam-2026-va-trien-khai-ke-hoach-2027-37124.html",
-      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/122026/30/13/kan-6551202612251849322026123009530820261230132202.7074350.jpg?randTime=1798698295",
-      "source": "Tạp chí Năng lượng Việt Nam",
-      "source_url": "https://nangluongvietnam.vn/",
-      "published": "2026-12-29T16:00:05+07:00",
-      "published_label": "29/12/2026",
-      "tags": [
-        "power"
-      ],
-      "icon": "network",
-      "region": "vietnam",
-      "score": 9
-    },
-    {
       "title": "Đồng bộ nguồn, lưới, phụ tải điện - Năm bài học kinh nghiệm và đề xuất giải pháp của EVN",
       "summary": "Quy hoạch điện VIII Điều chỉnh đặt ra những mục tiêu phát triển rất lớn cho hệ thống điện Việt Nam trong giai đoạn đến năm 2030 và định hướng đến năm",
       "url": "https://nangluongvietnam.vn/dong-bo-nguon-luoi-phu-tai-dien-nam-bai-hoc-kinh-nghiem-va-de-xuat-giai-phap-cua-evn-37043.html",
-      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/122026/28/05/in_social/832679089-1115759270981498-4847940299167729947-n20261228054811.jpg?randTime=1798698301",
+      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/122026/28/05/in_social/832679089-1115759270981498-4847940299167729947-n20261228054811.jpg?randTime=1798786122",
       "source": "Tạp chí Năng lượng Việt Nam",
       "source_url": "https://nangluongvietnam.vn/",
       "published": "2026-12-28T05:49:18+07:00",
@@ -158,26 +174,10 @@
       "score": 8
     },
     {
-      "title": "Công bố hòa lưới điện quốc gia dự án Nhà máy Nhiệt điện Na Dương 2",
-      "summary": "Ngày 26/12/2026, tại xã Na Dương, tỉnh Lạng Sơn, Tập đoàn Công nghiệp Than - Khoáng sản Việt Nam (TKV) và Tổng công ty Điện lực - TKV đã tổ chức Lễ cô",
-      "url": "https://nangluongvietnam.vn/cong-bo-hoa-luoi-dien-quoc-gia-du-an-nha-may-nhiet-dien-na-duong-2-37109.html",
-      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/122026/26/19/in_social/1798286854275-8576570955328032976-8576570955328032976-a917cdd01b6fdbd9d5c155c7fdd998d920261226191206.jpg?randTime=1798698293",
-      "source": "Tạp chí Năng lượng Việt Nam",
-      "source_url": "https://nangluongvietnam.vn/",
-      "published": "2026-12-26T19:18:10+07:00",
-      "published_label": "26/12/2026",
-      "tags": [
-        "power"
-      ],
-      "icon": "network",
-      "region": "vietnam",
-      "score": 14
-    },
-    {
       "title": "EVNGENCO3 khởi động hai dự án điện mặt trời nổi trên hồ Thủy điện Buôn Kuốp và Srêpốk 3 (tại Lâm Đồng)",
       "summary": "Hai dự án điện mặt trời trên hồ thủy điện Buôn Kuốp và Srêpốk 3 có tổng công suất 187 MW kết hợp hệ thống pin lưu trữ năng lượng (BESS), dự kiến cung",
       "url": "https://nangluongvietnam.vn/evngenco3-khoi-dong-hai-du-an-dien-mat-troi-noi-tren-ho-thuy-dien-buon-kuop-va-srepok-3-tai-lam-dong-37106.html",
-      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/122026/26/08/in_social/251226nghithuckhoidong-edit-2026122517555731820261226085124.8375610.jpg?randTime=1798698312",
+      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/122026/26/08/in_social/251226nghithuckhoidong-edit-2026122517555731820261226085124.8375610.jpg?randTime=1798786636",
       "source": "Tạp chí Năng lượng Việt Nam",
       "source_url": "https://nangluongvietnam.vn/",
       "published": "2026-12-26T08:55:58+07:00",
@@ -193,7 +193,7 @@
       "title": "Huawei Digital Power - Giải pháp điện mặt trời kết hợp lưu trữ năng lượng thông minh dành cho công nghiệp và thương mại",
       "summary": "Trong bối cảnh nhu cầu sử dụng năng lượng xanh ngày càng gia tăng, điện mặt trời kết hợp hệ thống lưu trữ năng lượng (PV + ESS) đang trở thành giải ph",
       "url": "https://nangluongvietnam.vn/huawei-digital-power-giai-phap-dien-mat-troi-ket-hop-luu-tru-nang-luong-thong-minh-danh-cho-cong-nghiep-va-thuong-mai-37103.html",
-      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/122026/25/10/in_social/h120261225101502.jpg?randTime=1798698294",
+      "image": "https://nangluongvietnam.vn/stores/news_dataimages/2026/122026/25/10/in_social/h120261225101502.jpg?randTime=1798786621",
       "source": "Tạp chí Năng lượng Việt Nam",
       "source_url": "https://nangluongvietnam.vn/",
       "published": "2026-12-25T10:18:38+07:00",

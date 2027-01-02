@@ -12,7 +12,7 @@
     const key = location.hash.slice(1);
     if (key === 'sizeGuide' && guide && guide.hidden) $('sizeToggle').click();
     if (page === '3' && $(key)?.classList.contains('gear-card')) {
-      chooseGroup('0');
+      window.fishCatalog?.reset();
       $(key).classList.add('chosen');
     }
     if (key && $(key) && root.contains($(key))) requestAnimationFrame(()=>$(key).scrollIntoView({block:'start'}));
@@ -56,48 +56,7 @@
       });
     }
   }
-  function chooseGroup(group) {
-    document.querySelectorAll('[data-filter]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.filter===group)));
-    document.querySelectorAll('.gear-card').forEach(card=>{
-      card.hidden=group!=='0' && card.dataset.category!==group;
-      card.classList.remove('chosen');
-    });
-  }
-  if (page === '3') {
-    const links = document.querySelectorAll('a[data-item]');
-    let sponsored = false;
-    for (const a of links) {
-      const link = window.fishLoverLinks?.[a.dataset.item]?.trim();
-      if (!link) continue;
-      try {
-        const u = new URL(link);
-        if (u.protocol!=='https:' || u.username || u.password || u.port ||
-            !['s.shopee.vn','shopee.vn','shope.ee','shp.ee','vn.shp.ee'].includes(u.hostname)) continue;
-        a.href = u.href;
-        a.rel = 'sponsored nofollow noopener noreferrer';
-        a.querySelector('span').dataset.vi = 'Xem trên Shopee';
-        a.querySelector('span').dataset.en = 'View on Shopee';
-        sponsored = true;
-      } catch { /* An invalid link leaves the server-rendered search link intact. */ }
-    }
-    if(sponsored) {
-      const msg=$('disclosure').querySelector('span');
-      msg.dataset.vi='Trang có liên kết tiếp thị. Tôi có thể nhận hoa hồng khi bạn mua qua liên kết. Ảnh minh họa, giá và thông số theo nhà bán trên Shopee.';
-      msg.dataset.en='I may earn a commission from qualifying purchases through affiliate links. Images are illustrative. Check current prices and specifications on Shopee.';
-    }
-    const filters=document.querySelectorAll('[data-filter]');
-    filters.forEach(button=>button.addEventListener('click',()=>{
-      chooseGroup(button.dataset.filter);
-      if (location.hash && location.hash!=='#catalog') history.replaceState(null,'',location.pathname+location.search+'#catalog');
-    }));
-    update=()=>{
-      document.querySelectorAll('.gear-photo img').forEach(img=>{
-        img.alt = isEn()?img.dataset.altEn:img.closest('article').querySelector('h3').dataset.vi;
-      });
-      document.querySelector('.gear-filters').setAttribute('aria-label', txt('Lọc phụ kiện','Filter accessories'));
-      links.forEach(link=>link.setAttribute('aria-label',link.querySelector('span').textContent+': '+link.closest('article').querySelector('h3').textContent));
-    };
-  }
+  if (page === '3' && window.fishCatalog) update=window.fishCatalog.update;
   function sync() {
     const lang=isEn()?'en':'vi';
     for (const el of document.querySelectorAll('[data-en][data-vi]')) el.textContent=el.dataset[lang];

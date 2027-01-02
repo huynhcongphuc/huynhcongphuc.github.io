@@ -89,7 +89,7 @@ document.addEventListener('DOMContentLoaded',()=>{
     renderDonuts();renderUpdatedAt();const error=document.getElementById('stats-error');if(error)error.style.display='none';
   }
 
-  async function loadStats(){const urls=[`${RAW_URL}?t=${Date.now()}`,`data/ga4-stats.json?t=${Date.now()}`];let lastError;for(const url of urls){try{const r=await fetch(url,{cache:'no-store'});if(!r.ok)throw new Error(`HTTP ${r.status}`);const d=await r.json();if(!d?.periods)throw new Error('Invalid stats payload');stats=d;render();return;}catch(err){lastError=err;}}console.warn('Stats refresh failed',lastError);if(!stats){document.getElementById('stats-error').style.display='block';}}
+  async function loadStats(){const urls=[`${RAW_URL}?t=${Date.now()}`,`/data/ga4-stats.json?t=${Date.now()}`];let lastError;for(const url of urls){try{const r=await fetch(url,{cache:'no-store'});if(!r.ok)throw new Error(`HTTP ${r.status}`);const d=await r.json();if(!d?.periods)throw new Error('Invalid stats payload');stats=d;render();return;}catch(err){lastError=err;}}console.warn('Stats refresh failed',lastError);if(!stats){document.getElementById('stats-error').style.display='block';}}
   document.querySelectorAll('[data-range]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('[data-range]').forEach(x=>x.classList.remove('active'));b.classList.add('active');range=b.dataset.range;render();}));
   new MutationObserver(m=>{if(m.some(x=>x.type==='attributes'&&x.attributeName==='lang'))setTimeout(render,0);}).observe(document.documentElement,{attributes:true});
   loadStats();setInterval(loadStats,60000);setInterval(renderUpdatedAt,15000);document.addEventListener('visibilitychange',()=>{if(!document.hidden){loadStats();renderUpdatedAt();}});

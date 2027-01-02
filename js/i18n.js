@@ -1,5 +1,8 @@
 document.addEventListener('DOMContentLoaded',()=>{
   const dictionary={
+    'Sản phẩm và dịch vụ':'Products and services',
+    'Danh sách sản phẩm':'Product list',
+    'Xem 8 phần mềm và liên hệ Huỳnh Công Phúc để tư vấn, đánh giá, triển khai công cụ, ứng dụng, website, máy chủ, hosting và hạ tầng mạng.':'Browse eight applications or contact Huynh Cong Phuc for consulting, assessment and deployment of software, websites, hosting, servers and networks.',
     'Đi đến nội dung':'Skip to content','Trang chủ Huỳnh Công Phúc':'Huynh Cong Phuc home','Mở menu':'Open menu','Điều hướng chính':'Main navigation',
     'Giới thiệu':'About','Chuyên môn':'Expertise','Hành trình':'Journey','Dấu ấn':'Highlights','Kỷ niệm':'Memories','Sản phẩm công nghệ':'Technology Products','Liên hệ':'Contact',
     'Xây dựng hệ thống':'Building reliable','tin cậy':'systems','bằng quy trình, kỹ thuật và công nghệ.':'through processes, engineering, and technology.',
@@ -39,16 +42,16 @@ document.addEventListener('DOMContentLoaded',()=>{
     nodes.forEach(node=>{const original=originals.get(node);node.nodeValue=lang==='en'?translated(original):original;});
     document.querySelectorAll('[data-vi][data-en]').forEach(el=>{el.textContent=el.dataset[lang]||el.textContent;});
     document.querySelectorAll('[aria-label],[alt],meta[content]').forEach(el=>attributes.forEach(attr=>{const key='original'+attr.replace('-','');const original=el.dataset[key];if(original!==undefined)el.setAttribute(attr,lang==='en'?(dictionary[original]||original):original);}));
-    const page=(location.pathname.split('/').pop()||'index.html').toLowerCase();
+    const page=location.pathname.split('/').filter(Boolean)[0]?.toLowerCase() || 'index';
     const titles={
-      'index.html':{vi:'Huỳnh Công Phúc | Kỹ sư Hệ thống điện, SCADA & Tự động hóa',en:'Huynh Cong Phuc | Power Systems, SCADA & Automation Engineer'},
-      'memories.html':{vi:'Kỷ niệm nghề nghiệp | Huỳnh Công Phúc',en:'Professional Memories | Huynh Cong Phuc'},
-      'products.html':{vi:'Sản phẩm công nghệ | Huỳnh Công Phúc',en:'Technology Products | Huynh Cong Phuc'},
-      'research.html':{vi:'Nghiên cứu hệ thống điện, DERMS & IEEE 2030.5 | Huỳnh Công Phúc',en:'Power Systems, DERMS & IEEE 2030.5 Research | Huynh Cong Phuc'},
-      'news.html':{vi:'Tin tức hệ thống điện | Huỳnh Công Phúc',en:'Power System News | Huynh Cong Phuc'},
-      'stats.html':{vi:'Thống kê truy cập | Huỳnh Công Phúc',en:'Website Statistics | Huynh Cong Phuc'}
+      'index':{vi:'Huỳnh Công Phúc | Kỹ sư Hệ thống điện, SCADA & Tự động hóa',en:'Huynh Cong Phuc | Power Systems, SCADA & Automation Engineer'},
+      'memories':{vi:'Kỷ niệm nghề nghiệp | Huỳnh Công Phúc',en:'Professional Memories | Huynh Cong Phuc'},
+      'products':{vi:'Sản phẩm và dịch vụ | Huỳnh Công Phúc',en:'Products and Services | Huynh Cong Phuc'},
+      'research':{vi:'Nghiên cứu hệ thống điện, DERMS & IEEE 2030.5 | Huỳnh Công Phúc',en:'Power Systems, DERMS & IEEE 2030.5 Research | Huynh Cong Phuc'},
+      'news':{vi:'Tin tức hệ thống điện | Huỳnh Công Phúc',en:'Power System News | Huynh Cong Phuc'},
+      'stats':{vi:'Thống kê truy cập | Huỳnh Công Phúc',en:'Website Statistics | Huynh Cong Phuc'}
     };
-    document.title=(titles[page]||titles['index.html'])[lang];
+    document.title=(titles[page]||titles['index'])[lang];
     document.querySelectorAll('[data-language-toggle] span').forEach(span=>span.textContent=lang==='en'?'Tiếng Việt':'English');
     localStorage.setItem('site-language',lang);
     document.dispatchEvent(new CustomEvent('site-language-applied',{detail:{lang}}));

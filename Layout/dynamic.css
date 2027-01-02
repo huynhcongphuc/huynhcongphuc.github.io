@@ -12,7 +12,7 @@
 
 /* Hero depth without extra image payload */
 .hero,.product-hero,.research-hero,.memory-hero,.stats-hero{position:relative;isolation:isolate}
-.hero::before,.product-hero::before,.research-hero::before,.memory-hero::before,.stats-hero::before{content:"";position:absolute;z-index:-1;width:min(46vw,620px);height:min(46vw,620px);right:-10%;top:-18%;border-radius:50%;background:radial-gradient(circle,rgba(27,108,168,.13),rgba(27,108,168,0) 68%);filter:blur(2px);pointer-events:none;animation:ambientFloat 12s ease-in-out infinite alternate}
+.hero::before,.product-hero::before,.research-hero::before,.memory-hero::before,.stats-hero::before{content:"";position:absolute;z-index:-1;width:min(46vw,620px);height:min(46vw,620px);right:0;top:-18%;border-radius:50%;background:radial-gradient(circle,rgba(27,108,168,.13),rgba(27,108,168,0) 68%);filter:blur(2px);pointer-events:none;animation:ambientFloat 12s ease-in-out infinite alternate}
 .hero::after{content:"";position:absolute;z-index:-1;width:320px;height:320px;left:-12%;bottom:4%;border-radius:50%;background:radial-gradient(circle,rgba(185,219,235,.2),rgba(185,219,235,0) 70%);pointer-events:none;animation:ambientFloat 16s ease-in-out infinite alternate-reverse}
 @keyframes ambientFloat{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(-16px,18px,0) scale(1.06)}}
 
@@ -67,6 +67,6 @@
 /* Reveal stagger is applied only after JS marks the document as enhanced. */
 .motion-ready .reveal{transition-delay:var(--reveal-delay,0ms)}
 
-@media(max-width:960px){.site-header nav>a:not(.nav-cta)::after{bottom:-3px;transform-origin:left}.motion-card{transform:none!important}.hero::before,.product-hero::before,.research-hero::before,.memory-hero::before,.stats-hero::before{right:-30%;top:-8%}}
+@media(max-width:960px){.site-header nav>a:not(.nav-cta)::after{bottom:-3px;transform-origin:left}.motion-card{transform:none!important}.hero::before,.product-hero::before,.research-hero::before,.memory-hero::before,.stats-hero::before{top:-8%}}
 @media(pointer:coarse){.motion-card,.portrait-card{transform:none!important}}
 @media(prefers-reduced-motion:reduce){.site-header,.site-header::after,.site-header nav>a::after,.portrait-card,.motion-card,.memory-card,.memory-card figcaption,.button svg,.product-download svg,.research-contact svg,.timeline::after,.timeline article,.timeline-dot,.stat-card strong,.geo-bar i{transition:none!important;animation:none!important}.hero::before,.hero::after,.product-hero::before,.research-hero::before,.memory-hero::before,.stats-hero::before,.live-dot{animation:none!important}.motion-card,.portrait-card,.memory-card{transform:none!important}}

@@ -3,15 +3,15 @@
   if(!document.querySelector('link[data-dynamic-ui]')){
     const link=document.createElement('link');
     link.rel='stylesheet';
-    link.href='Layout/dynamic.css?v=2';
-    link.dataset.dynamicUi='v2';
+    link.href='/Layout/dynamic.css?v=3';
+    link.dataset.dynamicUi='v3';
     document.head.appendChild(link);
   }
 
   const loadExtra=()=>{
     if(!document.querySelector('script[data-i18n-extra]')){
       const extra=document.createElement('script');
-      extra.src='js/i18n-extra.js?v=7';
+      extra.src='/js/i18n-extra.js?v=7';
       extra.defer=true;
       extra.dataset.i18nExtra='v7';
       document.head.appendChild(extra);
@@ -19,7 +19,7 @@
   };
   if(!document.querySelector('script[src*="js/i18n.js"]')){
     const base=document.createElement('script');
-    base.src='js/i18n.js?v=10';
+    base.src='/js/i18n.js?v=clean2';
     base.defer=true;
     base.onload=loadExtra;
     document.head.appendChild(base);
@@ -37,17 +37,17 @@ document.addEventListener('DOMContentLoaded',()=>{
 
   // Keep only useful top-level destinations. These items only jumped to homepage sections.
   if(nav){
-    ['#expertise','#journey','#highlights','index.html#expertise','index.html#journey','index.html#highlights'].forEach(href=>{
+    ['#expertise','#journey','#highlights','/#expertise','/#journey','/#highlights'].forEach(href=>{
       nav.querySelectorAll(`a[href="${href}"]`).forEach(a=>a.remove());
     });
   }
 
-  if(nav && !nav.querySelector('a[href="news.html"]')){
-    const newsLink=document.createElement('a'); newsLink.href='news.html';
+  if(nav && !nav.querySelector('a[href="/news"]')){
+    const newsLink=document.createElement('a'); newsLink.href='/news';
     const syncNewsLabel=()=>{newsLink.textContent=(document.documentElement.lang||'vi').toLowerCase().startsWith('en')?'Technology News':'Tin tức công nghệ';};
     syncNewsLabel();
-    if(location.pathname.endsWith('/news.html') || location.pathname.endsWith('news.html')) newsLink.classList.add('active');
-    const statsExisting=nav.querySelector('a[href="stats.html"]');
+    if(location.pathname.split('/')[1]==='news') newsLink.classList.add('active');
+    const statsExisting=nav.querySelector('a[href="/stats"]');
     const languageToggle=nav.querySelector('[data-language-toggle]');
     if(statsExisting) nav.insertBefore(newsLink,statsExisting);
     else if(languageToggle) nav.insertBefore(newsLink,languageToggle);
@@ -55,20 +55,20 @@ document.addEventListener('DOMContentLoaded',()=>{
     if('MutationObserver' in window)new MutationObserver(syncNewsLabel).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
   }
 
-  if(nav && !nav.querySelector('a[href="stats.html"]')){
-    const statsLink=document.createElement('a'); statsLink.href='stats.html';
+  if(nav && !nav.querySelector('a[href="/stats"]')){
+    const statsLink=document.createElement('a'); statsLink.href='/stats';
     const syncStatsLabel=()=>{statsLink.textContent=(document.documentElement.lang||'vi').toLowerCase().startsWith('en')?'Statistics':'Thống kê';};
     syncStatsLabel();
-    if(location.pathname.endsWith('/stats.html') || location.pathname.endsWith('stats.html')) statsLink.classList.add('active');
+    if(location.pathname.split('/')[1]==='stats') statsLink.classList.add('active');
     const languageToggle=nav.querySelector('[data-language-toggle]');
     if(languageToggle) nav.insertBefore(statsLink,languageToggle); else nav.appendChild(statsLink);
     if('MutationObserver' in window)new MutationObserver(syncStatsLabel).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
   }
   if(nav){
-    let goldfishLink=nav.querySelector('a[href="/FishLover/"], a[href="goldfish.html"]');
+    let goldfishLink=nav.querySelector('a[href="/FishLover/"]');
     if(!goldfishLink){
       goldfishLink=document.createElement('a');
-      const before=nav.querySelector('a[href="stats.html"]')||nav.querySelector('[data-language-toggle]')||nav.querySelector('.nav-cta');
+      const before=nav.querySelector('a[href="/stats"]')||nav.querySelector('[data-language-toggle]')||nav.querySelector('.nav-cta');
       if(before)nav.insertBefore(goldfishLink,before);else nav.appendChild(goldfishLink);
     }
     goldfishLink.href='/FishLover/';
@@ -106,7 +106,7 @@ document.addEventListener('DOMContentLoaded',()=>{
   const updateScrollUI=()=>{ticking=false;const y=window.scrollY||document.documentElement.scrollTop;const max=Math.max(1,document.documentElement.scrollHeight-window.innerHeight);document.documentElement.style.setProperty('--scroll-progress',`${Math.min(100,Math.max(0,(y/max)*100))}%`);if(header)header.classList.toggle('is-scrolled',y>24);const timeline=document.querySelector('.timeline');if(timeline){const rect=timeline.getBoundingClientRect();const start=window.innerHeight*.72,end=window.innerHeight*.22;const progress=Math.min(1,Math.max(0,(start-rect.top)/Math.max(1,rect.height+start-end)));timeline.style.setProperty('--timeline-progress',`${progress*100}%`);[...timeline.querySelectorAll('article')].forEach(article=>{const r=article.getBoundingClientRect();article.classList.toggle('is-active',r.top<window.innerHeight*.64&&r.bottom>window.innerHeight*.28);article.classList.toggle('is-past',r.top<window.innerHeight*.64);});}};
   const onScroll=()=>{if(!ticking){ticking=true;requestAnimationFrame(updateScrollUI)}};window.addEventListener('scroll',onScroll,{passive:true});window.addEventListener('resize',onScroll,{passive:true});updateScrollUI();
 
-  if(nav && 'IntersectionObserver' in window){const hashLinks=[...nav.querySelectorAll('a[href^="#"],a[href^="index.html#"]')];const sectionMap=new Map();hashLinks.forEach(link=>{const hash=link.getAttribute('href').split('#')[1];const section=hash?document.getElementById(hash):null;if(section)sectionMap.set(section,link);});if(sectionMap.size){const activeObserver=new IntersectionObserver(entries=>{const visible=entries.filter(e=>e.isIntersecting).sort((a,b)=>b.intersectionRatio-a.intersectionRatio)[0];if(!visible)return;hashLinks.forEach(l=>l.classList.remove('is-current'));sectionMap.get(visible.target)?.classList.add('is-current');},{rootMargin:'-28% 0px -58% 0px',threshold:[0,.15,.35,.6]});sectionMap.forEach((_,section)=>activeObserver.observe(section));}}
+  if(nav && 'IntersectionObserver' in window){const hashLinks=[...nav.querySelectorAll('a[href^="#"],a[href^="/#"]')];const sectionMap=new Map();hashLinks.forEach(link=>{const hash=link.getAttribute('href').split('#')[1];const section=hash?document.getElementById(hash):null;if(section)sectionMap.set(section,link);});if(sectionMap.size){const activeObserver=new IntersectionObserver(entries=>{const visible=entries.filter(e=>e.isIntersecting).sort((a,b)=>b.intersectionRatio-a.intersectionRatio)[0];if(!visible)return;hashLinks.forEach(l=>l.classList.remove('is-current'));sectionMap.get(visible.target)?.classList.add('is-current');},{rootMargin:'-28% 0px -58% 0px',threshold:[0,.15,.35,.6]});sectionMap.forEach((_,section)=>activeObserver.observe(section));}}
 
   const motionCards=[...document.querySelectorAll('.expertise-card,.product-card,.research-card,.stat-card,.table-card,.trend-card,.donut-card,.news-card')];motionCards.forEach(card=>card.classList.add('motion-card'));
   if(finePointer&&!reduceMotion){motionCards.forEach(card=>{card.addEventListener('pointermove',event=>{const rect=card.getBoundingClientRect();const x=(event.clientX-rect.left)/rect.width,y=(event.clientY-rect.top)/rect.height;card.style.setProperty('--tilt-y',`${(x-.5)*3.2}deg`);card.style.setProperty('--tilt-x',`${(.5-y)*3.2}deg`);card.style.setProperty('--card-x',`${x*100}%`);card.style.setProperty('--card-y',`${y*100}%`);},{passive:true});card.addEventListener('pointerleave',()=>{card.style.setProperty('--tilt-y','0deg');card.style.setProperty('--tilt-x','0deg');card.style.setProperty('--card-x','50%');card.style.setProperty('--card-y','50%');},{passive:true});});const portrait=document.querySelector('.portrait-card');if(portrait){portrait.addEventListener('pointermove',event=>{const rect=portrait.getBoundingClientRect();const x=(event.clientX-rect.left)/rect.width-.5,y=(event.clientY-rect.top)/rect.height-.5;portrait.style.setProperty('--portrait-x',`${x*5}px`);portrait.style.setProperty('--portrait-y',`${y*5}px`);portrait.style.setProperty('--portrait-ry',`${x*1.8}deg`);portrait.style.setProperty('--portrait-rx',`${-y*1.8}deg`);},{passive:true});portrait.addEventListener('pointerleave',()=>['--portrait-x','--portrait-y','--portrait-rx','--portrait-ry'].forEach(p=>portrait.style.removeProperty(p)),{passive:true});}}

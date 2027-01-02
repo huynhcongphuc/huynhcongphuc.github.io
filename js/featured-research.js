@@ -18,7 +18,7 @@
     const title = content?.querySelector('h2');
     const summary = content?.querySelector(':scope > p:not(.research-authors)');
     const type = content?.querySelector('.research-topline span');
-    const target = item.id ? `research.html#${item.id}` : 'research.html';
+    const target = item.id ? `/research#${item.id}` : '/research';
 
     if (sourceImage) {
       const image = document.createElement('img');
@@ -40,7 +40,7 @@
     return card;
   };
 
-  fetch('research.html', { cache: 'no-cache' })
+  fetch('/research/', { cache: 'no-cache' })
     .then((response) => {
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       return response.text();
@@ -64,6 +64,6 @@
       document.dispatchEvent(new CustomEvent('site-content-updated'));
     })
     .catch(() => {
-      // Giữ nội dung dự phòng có sẵn trong HTML khi không tải được research.html.
+      // Giữ nội dung dự phòng có sẵn trong HTML khi không tải được /research.
     });
 })();

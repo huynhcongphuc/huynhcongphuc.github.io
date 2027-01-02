@@ -1,0 +1,125 @@
+:root{--pine:#123e30;--moss:#376644;--stone:#617166;--edge:#dce5da;--sun:#d5ef98;--cream:#f7f9f4;--blue:#23623f}
+body{background:var(--cream)}
+.garden{width:min(1180px,calc(100% - 56px));margin:26px auto 48px;color:var(--pine);font:16px/1.5 "Segoe UI",system-ui,sans-serif}
+.garden [hidden]{display:none!important}
+.garden :is(a,select,input,button):focus-visible{outline:3px solid #df792e;outline-offset:4px}
+.garden :is(h1,h2,h3,p){margin:0;color:inherit;letter-spacing:normal}
+.garden svg{width:18px;height:18px;flex:none;stroke-width:1.8}
+.garden :is(a,select,button){cursor:pointer}
+.garden :is(input,button,select){font:inherit;color:inherit}
+.garden :is(a,button){-webkit-tap-highlight-color:transparent}
+#catalog,#main{scroll-margin-top:96px}
+.canopy{position:relative;isolation:isolate;overflow:hidden;border-radius:26px;background:#143b2f;color:#fff;display:flex;align-items:center}
+.canopy img,.canopy:before{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 48%;z-index:-2}
+.canopy img{left:24%;width:76%;object-position:53% 46%}
+.canopy:before{content:"";z-index:-1;background:linear-gradient(90deg,#0d3529 25%,#0d3529ee 33%,#0d352998 46%,#0c261e0f 70%)}
+.intro{padding:40px 4.4% 42px;max-width:660px}
+.kicker,.explore,.tools,.search,.sorting,.groups,.disclosure,.seller,.deal,.buy,.return,.return a,.garden h2{display:flex;align-items:center;gap:10px}
+.kicker{font-size:12px;letter-spacing:.15em;text-transform:uppercase;color:var(--sun);font-weight:700}
+.kicker svg{width:21px;height:21px}
+.garden h1{font:normal clamp(3.2rem,5.55vw,5.1rem)/1.18 Georgia,"Times New Roman",serif;letter-spacing:-.045em;margin:13px 0 9px}
+.garden h1 em{color:#d7f2a2;font-weight:normal}
+.intro p{font-size:17px;color:#ecf4e7;max-width:395px;line-height:1.52}
+.explore{display:inline-flex;background:var(--sun);color:#163d25;border-radius:28px;margin-top:23px;padding:12px 21px;gap:18px;font-weight:700;font-size:14px}
+.explore:hover{background:#e9ffc1}
+.tools{margin:36px 0 17px;gap:12px}
+.garden h2{font-size:clamp(23px,2.1vw,31px);line-height:1.27;font-weight:700;letter-spacing:-.035em}
+.tools h2{margin-right:auto}
+#total{font-size:14px;line-height:1.5;background:#e4efdd;color:var(--moss);border-radius:1em;letter-spacing:normal;padding:3px 10px}
+.tools label{height:44px;border:1px solid #cfdacd;border-radius:12px;background:white;font-size:14px;padding:0 13px;color:#375446;gap:9px}
+.tools label:focus-within{border-color:var(--moss);box-shadow:0 0 0 2px #55915433}
+.search{width:min(32%,325px)}
+.tools :is(input,select){background:transparent;border:0;height:100%;box-shadow:none;outline:0!important;margin:0;padding:0;width:100%;min-width:0}
+.tools select{padding-right:5px;font-weight:600}
+.groups{flex-wrap:wrap;gap:8px}
+.groups button,#undo{border-radius:24px;background:#fff;border:1px solid #d1dfce;font-size:14px;font-weight:600;line-height:1.3;min-height:40px;padding:8px 16px;transition:background .15s,border-color .15s}
+.groups button:hover{border-color:var(--moss)}
+.groups [aria-pressed=true],#undo{background:var(--pine);border-color:var(--pine);color:white}
+.disclosure{margin:16px 0 19px!important;font-size:13px;color:#53675a!important;gap:7px;align-items:flex-start}
+.disclosure svg{width:16px;height:16px;margin-top:2px}
+.products{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.plant-card{background:#fff;border:1px solid #e0e7db;border-radius:18px;box-shadow:0 4px 14px #14382006;transition:box-shadow .2s,transform .2s;min-width:0}
+.plant-card a{display:flex;flex-direction:column;height:100%;border-radius:inherit;padding:9px;gap:0;overflow:hidden}
+.photo{background:#f1f5ed;aspect-ratio:1;overflow:hidden;border-radius:12px}
+.photo img{height:100%;width:100%;object-fit:contain;transition:transform .3s}
+.details{display:flex;flex-direction:column;padding:14px 7px 7px;flex:1}
+.kind{font-size:11px;font-weight:750;letter-spacing:.08em;text-transform:uppercase;color:#53733d;line-height:1.4}
+.plant-card h3{font:680 17px/1.42 "Segoe UI",system-ui,sans-serif;letter-spacing:-.018em;margin:6px 0 10px;overflow-wrap:anywhere}
+.seller{gap:6px;font-size:12px;color:#5d6c62;margin:auto 0 16px;overflow-wrap:anywhere}
+.seller svg{width:14px;height:14px}
+.deal{flex-wrap:wrap;justify-content:space-between;gap:10px;border-top:1px solid #e5eadf;padding-top:12px}
+.deal strong{font-size:19px;letter-spacing:-.024em;white-space:nowrap}
+.buy{background:#ffede5;color:#aa3413;border-radius:9px;font-weight:700;font-size:12px;padding:9px 10px;gap:4px;white-space:nowrap;justify-content:center}
+.buy svg,.return svg{width:16px;height:16px}
+@media(hover:hover){
+ .plant-card:hover{transform:translateY(-3px);box-shadow:0 10px 32px #203b2417}
+ .plant-card:hover img{transform:scale(1.025)}
+ .plant-card:hover .buy{background:#c84116;color:#fff}
+}
+#empty{padding:42px 6px;text-align:center;background:#fff;border-radius:18px}
+#undo{margin-top:16px}
+#fishing{display:flex;gap:28px;align-items:center;justify-content:space-between;background:#e9f1f3;padding:24px;border-radius:20px;margin-top:40px;color:#173e48}
+#fishing h2{font-size:23px}#fishing h2 svg{width:26px;height:26px}
+#fishing p{font-size:15px;max-width:380px;margin-top:7px}
+#fishing .plant-card{flex:0 1 560px}
+#fishing a{flex-direction:row;align-items:center}
+#fishing .photo{width:142px;flex:none}
+#fishing .details{padding:6px 12px 6px 18px}
+#fishing h3{margin:0 0 5px}#fishing .seller{margin-bottom:9px}
+#fishing .kind{display:none}
+.return{margin-top:28px;font-size:14px;font-weight:660}
+.return a:last-child{margin-left:auto}
+.return a:hover{text-decoration:underline}
+@media(max-width:1100px){
+ .products{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+ .groups button{font-size:13px;padding:8px 13px}
+ .intro p{max-width:340px}
+}
+@media(max-width:850px){
+ .garden{width:calc(100% - 36px);margin-top:18px}
+ .tools{flex-wrap:wrap;gap:10px}
+ .tools h2{width:100%;margin-bottom:6px}
+ .search{flex:1;min-width:0}
+ .products{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .groups{gap:7px}.canopy img{left:16%;width:84%}
+ .intro{padding:30px 5%}.intro p{font-size:16px;max-width:310px}
+ #fishing{display:block;padding:17px}#fishing p{max-width:none;margin-bottom:16px}
+}
+@media(max-width:570px){
+ .garden{width:calc(100% - 28px);margin:14px auto 25px}
+ .canopy{border-radius:20px}
+ .canopy img{inset:0;width:100%;object-position:57% 46%}
+ .canopy:before{background:linear-gradient(84deg,#082f22f7 2%,#0c3225b8 48%,#08251e34 100%)}
+ .intro{padding:26px 20px 28px}
+ .garden h1{font-size:clamp(36px,10.8vw,54px);margin:10px 0}
+ .intro p{max-width:82%;font-size:14.5px;line-height:1.52}
+ .explore{font-size:13px;margin-top:18px;padding:11px 16px}
+ .kicker{font-size:10px}
+ .tools{margin:25px 0 13px;gap:8px}
+ .tools label{font-size:13px;padding:0 10px;gap:6px}
+ .tools .sorting svg{display:none}
+ .groups button{padding:7px 12px;min-height:37px;font-size:12.5px}
+ .disclosure{font-size:12px;margin:14px 0!important}
+ .products{gap:12px 10px}
+ .plant-card{border-radius:15px}
+ .plant-card a{padding:6px}
+ .photo{border-radius:10px}
+ .details{padding:10px 4px 4px}
+ .plant-card h3{font-size:14px;line-height:1.4;margin:5px 0 9px}
+ .kind{font-size:10px;letter-spacing:.036em}
+ .deal{gap:6px;padding-top:8px}
+ .deal strong{font-size:17px}
+ .seller{font-size:11px;line-height:1.4;align-items:flex-start;margin-bottom:12px}
+ .buy{width:100%;font-size:12px;padding:9px 3px}
+ #fishing{margin-top:26px;padding:14px}
+ #fishing h2{font-size:21px}#fishing p{font-size:14px}
+ #fishing .photo{width:35%}#fishing .details{padding:6px 4px 5px 10px}
+ .return{font-size:12px;gap:6px}.return a{gap:4px}
+}
+@media(max-width:370px){
+ .tools label{padding:0 7px;font-size:12px}.tools .search svg{display:none}
+ .garden{width:calc(100% - 20px)}
+ .details{padding-inline:2px}.buy{font-size:11.5px}
+ #fishing .kind{display:none}
+}
+@media(prefers-reduced-motion:reduce){.garden *{transition:none!important}}

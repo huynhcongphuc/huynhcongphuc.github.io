@@ -78,6 +78,17 @@ document.addEventListener('DOMContentLoaded',()=>{
     if('MutationObserver' in window)new MutationObserver(syncGoldfishLabel).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
   }
 
+  if(nav){
+    const garden=nav.querySelector('a[href="/PlantLover/shop/"]') || document.createElement('a');
+    garden.href='/PlantLover/shop/';
+    garden.dataset.vi='Cây kiểng';garden.dataset.en='Plant shop';
+    const syncGarden=()=>{garden.textContent=document.documentElement.lang.startsWith('en')?garden.dataset.en:garden.dataset.vi;};
+    syncGarden();
+    nav.querySelector('a[href="/FishLover/"]').after(garden);
+    if(location.pathname.startsWith('/PlantLover/')){garden.classList.add('active');garden.setAttribute('aria-current','page');}
+    document.addEventListener('site-language-applied',syncGarden);
+  }
+
   if(nav && !nav.querySelector('[data-language-toggle]')){
     const langButton=document.createElement('button'); langButton.className='language-toggle'; langButton.type='button'; langButton.dataset.languageToggle='';
     langButton.innerHTML='<i data-lucide="languages"></i><span>English</span>';

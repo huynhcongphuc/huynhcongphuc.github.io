@@ -65,15 +65,16 @@ document.addEventListener('DOMContentLoaded',()=>{
     if('MutationObserver' in window)new MutationObserver(syncStatsLabel).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
   }
   if(nav){
-    let goldfishLink=nav.querySelector('a[href="goldfish.html"]');
+    let goldfishLink=nav.querySelector('a[href="/FishLover/"], a[href="goldfish.html"]');
     if(!goldfishLink){
-      goldfishLink=document.createElement('a');goldfishLink.href='goldfish.html';
+      goldfishLink=document.createElement('a');
       const before=nav.querySelector('a[href="stats.html"]')||nav.querySelector('[data-language-toggle]')||nav.querySelector('.nav-cta');
       if(before)nav.insertBefore(goldfishLink,before);else nav.appendChild(goldfishLink);
     }
-    const syncGoldfishLabel=()=>{goldfishLink.textContent=(document.documentElement.lang||'vi').toLowerCase().startsWith('en')?'Goldfish':'Đam mê cá vàng';};
+    goldfishLink.href='/FishLover/';
+    const syncGoldfishLabel=()=>{goldfishLink.textContent=(document.documentElement.lang||'vi').toLowerCase().startsWith('en')?'Passion for Aquarium Fish':'Đam mê cá cảnh';};
     syncGoldfishLabel();
-    if(location.pathname.endsWith('/goldfish.html')){goldfishLink.classList.add('active');goldfishLink.setAttribute('aria-current','page');}
+    if(/^\/FishLover(?:\/|$)/.test(location.pathname)){goldfishLink.classList.add('active');goldfishLink.setAttribute('aria-current','page');}
     if('MutationObserver' in window)new MutationObserver(syncGoldfishLabel).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
   }
 

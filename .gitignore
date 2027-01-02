@@ -1,0 +1,3 @@
+# Never check clear-text private photographs or the local album key into this repository.
+/picture/gallery/
+/safe-work/
